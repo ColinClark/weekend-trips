@@ -7,49 +7,49 @@ X-WR-CALNAME:Main Calendar (trips & events)
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef8129bd18fc10cd58824a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20270118
 SUMMARY:Georg Lührig – Jugendstil und Symbolismus (Museum Wiesbaden)
 LOCATION:Wiesbaden (Museum Wiesbaden)
 DESCRIPTION:Exhibition · 22 May 2026 – 17 Jan 2027\nhttps://museum-wiesb
- aden.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef817884ece
- ecc4baf7563
+ aden.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef817884e
+ ceecc4baf7563
 URL:https://museum-wiesbaden.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81c8a013c2bf8fa48caf@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260601
 SUMMARY:Michelstädter Bienenmarkt (Pentecost town festival)
 LOCATION:Michelstadt (Odenwald)
 DESCRIPTION:Town festival · Around Pentecost (2026: 22–31 May)\nhttps://
  www.michelstadt.de/feste-maerkte/\nFeed: Local events\nNotion: https://app
- .notion.com/3f7ff850d5ef8176871ddba7a28c13cf
+ .notion.com/p/3f7ff850d5ef8176871ddba7a28c13cf
 URL:https://www.michelstadt.de/feste-maerkte/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81bbaa2cd21c92dca127@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260525
 SUMMARY:Mittelalterliches Spectaculum ('Esse Vosolvia')
 LOCATION:Oberwesel (Middle Rhine)
 DESCRIPTION:Medieval · Pentecost weekend (2026: smaller Hoffest 23–24 Ma
  y)\nhttps://www.mittelalterliches-spectaculum.de/\nFeed: Local events\nNot
- ion: https://app.notion.com/3f7ff850d5ef81be99fff1ce645fc441
+ ion: https://app.notion.com/p/3f7ff850d5ef81be99fff1ce645fc441
 URL:https://www.mittelalterliches-spectaculum.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81bcbe67e758281a724b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:Historic Geißbockversteigerung (goat auction tradition with Lambre
@@ -57,8 +57,8 @@ SUMMARY:Historic Geißbockversteigerung (goat auction tradition with Lambre
 LOCATION:Deidesheim (Pfalz)
 DESCRIPTION:Tradition · Pentecost Tuesday (2026: 26 May)\nhttps://www.deid
  esheim.de/veranstaltungen/gei%C3%9Fbocktradition_historische_gei%C3%9Fbock
- versteigerung.html\nFeed: Local events\nNotion: https://app.notion.com/3f7
- ff850d5ef818392c4dc09fbd5f6b5
+ versteigerung.html\nFeed: Local events\nNotion: https://app.notion.com/p/3
+ f7ff850d5ef818392c4dc09fbd5f6b5
 URL:https://www.deidesheim.de/veranstaltungen/gei%C3%9Fbocktradition_histor
  ische_gei%C3%9Fbockversteigerung.html
 CATEGORIES:Local events
@@ -66,34 +66,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef819f847ed866e8ea4f25@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20270201
 SUMMARY:A Step Ahead – 125 Jahre Mathildenhöhe
 LOCATION:Darmstadt (Mathildenhöhe)
 DESCRIPTION:Exhibition · 6 Jun 2026 – 31 Jan 2027\, Tue–Sun 11–18\nh
  ttps://www.mathildenhoehe.de/\nFeed: Arts\nNotion: https://app.notion.com/
- 3f7ff850d5ef81bbbda0cad5ae3f7ef4
+ p/3f7ff850d5ef81bbbda0cad5ae3f7ef4
 URL:https://www.mathildenhoehe.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-405ff850d5ef818cb1f6feca921a1e37@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20270111
 SUMMARY:Bloom up! Die Sprache der Blumen (Kunsthalle Baden-Baden)
 LOCATION:Baden-Baden (Staatliche Kunsthalle)
 DESCRIPTION:https://www.bloomup-ausstellung.de/\nFeed: Arts\nNotion: https:
- //app.notion.com/405ff850d5ef81449df1d26a051a7421
+ //app.notion.com/p/405ff850d5ef81449df1d26a051a7421
 URL:https://www.bloomup-ausstellung.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef816b9efefa89c51c44e9@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260714
 SUMMARY:Moselwein-Festival on the Trarbach riverbank\, incl. 'Unterwelt' ce
@@ -101,98 +101,98 @@ SUMMARY:Moselwein-Festival on the Trarbach riverbank\, incl. 'Unterwelt' ce
 LOCATION:Traben-Trarbach (Mosel)
 DESCRIPTION:Wine festival · July (2026: 10–13 Jul)\nhttps://www.traben-t
  rarbach.de/de/moselweinfestival.html\nFeed: Local events\nNotion: https://
- app.notion.com/3f7ff850d5ef81ce84c7d4f62618e0a7
+ app.notion.com/p/3f7ff850d5ef81ce84c7d4f62618e0a7
 URL:https://www.traben-trarbach.de/de/moselweinfestival.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81f29161e10c6b30ed99@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20270111
 SUMMARY:Zu den Sternen! (Arp Museum)
 LOCATION:Remagen-Rolandseck (Arp Museum)
 DESCRIPTION:Exhibition · 10 Jul 2026 – 10 Jan 2027\nhttps://arpmuseum.or
- g/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8142aa60f751fce
- 37442
+ g/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8142aa60f751f
+ ce37442
 URL:https://arpmuseum.org/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef810a8d39f53bdeeedf14@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260721
 SUMMARY:Stadtmauerfest along the town wall
 LOCATION:Freinsheim (Pfalz)
 DESCRIPTION:Town festival · July (2026: 17–20 Jul)\nhttps://www.urlaubsr
  egion-freinsheim.de/de/veranstaltung/stadtmauerfest\nFeed: Local events\nN
- otion: https://app.notion.com/3f7ff850d5ef818da0d4d1d7366f76f6
+ otion: https://app.notion.com/p/3f7ff850d5ef818da0d4d1d7366f76f6
 URL:https://www.urlaubsregion-freinsheim.de/de/veranstaltung/stadtmauerfest
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef8178b111d09297efeef4@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260723
 DTEND;VALUE=DATE:20260803
 SUMMARY:Belcanto Opera Festival 'Rossini in Wildbad'
 LOCATION:Bad Wildbad (Northern Black Forest)
 DESCRIPTION:Music · Late July – early August (2026: 23 Jul – 2 Aug)\nh
  ttps://rossini-in-wildbad.de/\nFeed: Local events\nNotion: https://app.not
- ion.com/3f7ff850d5ef81d1b07ffd4c9bfc0e0c
+ ion.com/p/3f7ff850d5ef81d1b07ffd4c9bfc0e0c
 URL:https://rossini-in-wildbad.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef817cb537d246038aa3b2@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260819
 SUMMARY:Deidesheimer Weinkerwe with open wine courtyards
 LOCATION:Deidesheim (Pfalz)
 DESCRIPTION:Wine festival · Two weekends in August (2026: 7–11 & 14–18
   Aug)\nhttps://www.deidesheim.de/veranstaltungen/deidesheimer-weinkerwe.ht
- ml\nFeed: Local events\nNotion: https://app.notion.com/3f7ff850d5ef81c68c9
- 4d929f8883d15
+ ml\nFeed: Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef81c68
+ c94d929f8883d15
 URL:https://www.deidesheim.de/veranstaltungen/deidesheimer-weinkerwe.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef8150913ceae14cb32949@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20270111
 SUMMARY:Simon Hantaï (Museum Frieder Burda)
 LOCATION:Baden-Baden (Museum Frieder Burda)
 DESCRIPTION:Exhibition · 15 Aug 2026 – 10 Jan 2027\nhttps://www.museum-f
- rieder-burda.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8
- 1108812cf9a25cf391c
+ rieder-burda.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5e
+ f81108812cf9a25cf391c
 URL:https://www.museum-frieder-burda.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-40cff850d5ef8141a2e4f08f58145475@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20270111
 SUMMARY:Freund*innenschaft – group show (Kunsthalle Mainz)
 LOCATION:Mainz (Kunsthalle Mainz)
 DESCRIPTION:https://www.kunsthalle-mainz.de/\nFeed: Arts\nNotion: https://a
- pp.notion.com/40cff850d5ef8134af41ec56fdd2b841
+ pp.notion.com/p/40cff850d5ef8134af41ec56fdd2b841
 URL:https://www.kunsthalle-mainz.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef816c8801eaed9001b414@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260908
 SUMMARY:Weinfest der Mittelmosel – wine street\, parade (Sun)\, fireworks
@@ -201,7 +201,7 @@ LOCATION:Bernkastel-Kues (Mosel)
 DESCRIPTION:Wine festival · 5 days around the first Sunday in September (2
  026: 3–7 Sep)\nhttps://www.bernkastel.de/bernkastel-kues/kues/weinfest-d
  er-mittelmosel-in-bernkast/event.html\nFeed: Local events\nNotion: https:/
- /app.notion.com/3f7ff850d5ef8174afa7dc387a40f791
+ /app.notion.com/p/3f7ff850d5ef8174afa7dc387a40f791
 URL:https://www.bernkastel.de/bernkastel-kues/kues/weinfest-der-mittelmosel
  -in-bernkast/event.html
 CATEGORIES:Local events
@@ -209,57 +209,57 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-428ff850d5ef81f6b893d6331f516be5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20270208
 SUMMARY:Niki de Saint Phalle – Dream Machine (Kunstpalast)
 LOCATION:Düsseldorf (Kunstpalast)
 DESCRIPTION:Exhibition · running now\, to 7 Feb 2027 · closed Mon\nhttps:
  //www.kunstpalast.de/de/programm/ausstellungen/\nFeed: Arts\nNotion: https
- ://app.notion.com/428ff850d5ef8151814bc85c769cc9b2
+ ://app.notion.com/p/428ff850d5ef8151814bc85c769cc9b2
 URL:https://www.kunstpalast.de/de/programm/ausstellungen/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81c2bebdd39eddb710d4@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260915
 SUMMARY:Oberweseler Weinmarkt (normally with 'Rhein in Flammen' fireworks)
 LOCATION:Oberwesel (Middle Rhine)
 DESCRIPTION:Wine festival · September (2026: 10–14 Sep)\nhttps://oberwes
- el.de/\nFeed: Local events\nNotion: https://app.notion.com/3f7ff850d5ef819
- 4a2adcae62f2d1e3a
+ el.de/\nFeed: Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef8
+ 194a2adcae62f2d1e3a
 URL:https://oberwesel.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef816fa2d6ef959a4ece72@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20270118
 SUMMARY:Maria Magdalena (Städel)
 LOCATION:Frankfurt am Main (Städel Museum)
 DESCRIPTION:Exhibition · 17 Sep 2026 – 17 Jan 2027\nhttps://www.staedelm
- useum.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8119a617
- eb052e9405e0
+ useum.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8119a6
+ 17eb052e9405e0
 URL:https://www.staedelmuseum.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef81ec911dc64051839df7@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20270201
 SUMMARY:IM SCHNITT – König & Leske (Museum Schlosspark)
 LOCATION:Bad Kreuznach (Museum Schlosspark)
 DESCRIPTION:Part II in the Puricelli-Salon 7–29 Nov.\nhttps://forumcultur
  a.de/blogs/schlosspark-termine/teil-ii-zur-sonderausstellung-von-birgit-ko
- nig-nbsp-frank-leske\nFeed: Arts\nNotion: https://app.notion.com/3feff850d
- 5ef812a9d32e2a711084fc9
+ nig-nbsp-frank-leske\nFeed: Arts\nNotion: https://app.notion.com/p/3feff85
+ 0d5ef812a9d32e2a711084fc9
 URL:https://forumcultura.de/blogs/schlosspark-termine/teil-ii-zur-sonderaus
  stellung-von-birgit-konig-nbsp-frank-leske
 CATEGORIES:Arts
@@ -267,98 +267,98 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-421ff850d5ef81ccb2d8e73872203f2e@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20270215
 SUMMARY:Kaihō – Japanese Women Artists after 1945 (Mudam Luxembourg)
 LOCATION:Luxembourg-Kirchberg (Mudam)
 DESCRIPTION:Exhibition · 25 Sep 2026 – 14 Feb 2027 · closed Mon · Troi
  s Glands car park\nhttps://www.mudam.com/whats-on/exhibitions\nFeed: Arts\
- nNotion: https://app.notion.com/421ff850d5ef8130b070d2f340826a87
+ nNotion: https://app.notion.com/p/421ff850d5ef8130b070d2f340826a87
 URL:https://www.mudam.com/whats-on/exhibitions
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81038964dde6694d1440@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20270906
 SUMMARY:Constellations (Fondation Beyeler\, new Zumthor building)
 LOCATION:Riehen / Basel (Switzerland)
 DESCRIPTION:Exhibition · 26 Sep 2026 – 5 Sep 2027 · closed Mon & Tue\nh
  ttps://www.fondationbeyeler.ch/\nFeed: Arts\nNotion: https://app.notion.co
- m/3f7ff850d5ef81ab9592c29e5a46bf64
+ m/p/3f7ff850d5ef81ab9592c29e5a46bf64
 URL:https://www.fondationbeyeler.ch/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81b9b5d9f6e41dea8dc3@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20270301
 SUMMARY:Geoffrey Bawa (Vitra Design Museum)
 LOCATION:Weil am Rhein (Vitra Campus)
 DESCRIPTION:Exhibition · 26 Sep 2026 – 28 Feb 2027\nhttps://www.design-m
- useum.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8193a69c
- ec567ff313c5
+ useum.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8193a6
+ 9cec567ff313c5
 URL:https://www.design-museum.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-40cff850d5ef81b28145e7d85cde9830@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20270111
 SUMMARY:Hilarius Hofstede – Courant Van Gogh (Kunsthalle Darmstadt)
 LOCATION:Darmstadt (Kunsthalle)
 DESCRIPTION:Public tours Sun 15 and 29 Nov\, 15:00.\nhttps://www.kunsthalle
- -darmstadt.de/\nFeed: Arts\nNotion: https://app.notion.com/40cff850d5ef818
- 090b8f384e886961a
+ -darmstadt.de/\nFeed: Arts\nNotion: https://app.notion.com/p/40cff850d5ef8
+ 18090b8f384e886961a
 URL:https://www.kunsthalle-darmstadt.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef817f88b0c84c828abed5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20270405
 SUMMARY:Sprechende Bilder (Arp Museum)
 LOCATION:Remagen-Rolandseck (Arp Museum)
 DESCRIPTION:Exhibition · 27 Sep 2026 – 4 Apr 2027 (old masters from Luxe
  mbourg)\nhttps://arpmuseum.org/\nFeed: Arts\nNotion: https://app.notion.co
- m/3f7ff850d5ef812c94f8c0a43ec60746
+ m/p/3f7ff850d5ef812c94f8c0a43ec60746
 URL:https://arpmuseum.org/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:place-3f6ff850d5ef81238e5fde1fa87e6919@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20260928
 DTEND;VALUE=DATE:20261001
 SUMMARY:St. Wendel stay (8/10)
 LOCATION:Angel's Hotel am Fruchtmarkt\, St. Wendel (Saarland)
 DESCRIPTION:Stayed 28–30 Sep 2026. Rated 8/10\, full review on the place 
  page.\nhttps://www.angelshotel-fruchtmarkt.de/\nFeed: Long weekends\nNotio
- n: https://app.notion.com/3f7ff850d5ef813da0cef8d4d477ba87
+ n: https://app.notion.com/p/3f7ff850d5ef813da0cef8d4d477ba87
 URL:https://www.angelshotel-fruchtmarkt.de/
 CATEGORIES:Long weekends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef81359422e90100bc120d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20270118
 SUMMARY:Willem de Kooning at work (Rijksmuseum)
 LOCATION:Amsterdam (Rijksmuseum)
 DESCRIPTION:https://www.rijksmuseum.nl/en/whats-on/exhibitions/willem-de-ko
- oning-at-work\nFeed: Arts\nNotion: https://app.notion.com/3feff850d5ef810f
- a722e4fae93fcc2c
+ oning-at-work\nFeed: Arts\nNotion: https://app.notion.com/p/3feff850d5ef81
+ 0fa722e4fae93fcc2c
 URL:https://www.rijksmuseum.nl/en/whats-on/exhibitions/willem-de-kooning-at
  -work
 CATEGORIES:Arts
@@ -366,7 +366,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f8ff850d5ef816b8bb0dcaba7330bb7@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261026
 SUMMARY:Wendelskirmes & Wendelsmarkt (pilgrimage week\, Oktoberfest tent\, 
@@ -376,7 +376,8 @@ DESCRIPTION:Town festival · 13–25 Oct 2026: Wallfahrtswoche 13–20 Oct\
  ; funfair from 17 Oct\; Wendelsmarkt (200+ stalls) Tue 20 Oct\; fireworks 
  Sun 25 Oct ~20:30\nhttps://www.saarnews.com/veranstaltungen/st-wendeler-ki
  rmes-2026-verbindet-wallfahrtswoche-markt-und-vergnuegungspark/\nFeed: Loc
- al events\nNotion: https://app.notion.com/3f8ff850d5ef8161a7caca25b5f7e477
+ al events\nNotion: https://app.notion.com/p/3f8ff850d5ef8161a7caca25b5f7e4
+ 77
 URL:https://www.saarnews.com/veranstaltungen/st-wendeler-kirmes-2026-verbin
  det-wallfahrtswoche-markt-und-vergnuegungspark/
 CATEGORIES:Local events
@@ -384,7 +385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81fa8614fd506ba5e131@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261021
 SUMMARY:Limburger Oktoberfest (Marktplatz / Markthalle)
@@ -392,14 +393,14 @@ LOCATION:Limburg an der Lahn
 DESCRIPTION:Town festival · Mid-October (2026: 16–20 Oct\; official open
  ing Fri 16 Oct 18:00 with fireworks 20:00)\nhttps://www.limburg.de/Freizei
  t-Tourismus/Veranstaltungskalender/\nFeed: Local events\nNotion: https://a
- pp.notion.com/3f7ff850d5ef81d988f0e4e1ad56719e
+ pp.notion.com/p/3f7ff850d5ef81d988f0e4e1ad56719e
 URL:https://www.limburg.de/Freizeit-Tourismus/Veranstaltungskalender/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-421ff850d5ef8102b173d956a973698a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20270111
 SUMMARY:Lotte Hofmann-Textilkunstpreis 2026 (Textilsammlung Max Berk\, Heid
@@ -407,8 +408,8 @@ SUMMARY:Lotte Hofmann-Textilkunstpreis 2026 (Textilsammlung Max Berk\, Heid
 LOCATION:Heidelberg-Ziegelhausen
 DESCRIPTION:Exhibition · to 10 Jan 2027 · Wed\, Sat\, Sun 13–18 only\nh
  ttps://www.museum-heidelberg.de/Museum-Heidelberg/startseite/ausstellungen
- .html\nFeed: Arts\nNotion: https://app.notion.com/421ff850d5ef81bc9ae5c162
- 5941ec25
+ .html\nFeed: Arts\nNotion: https://app.notion.com/p/421ff850d5ef81bc9ae5c1
+ 625941ec25
 URL:https://www.museum-heidelberg.de/Museum-Heidelberg/startseite/ausstellu
  ngen.html
 CATEGORIES:Arts
@@ -416,75 +417,75 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81e1a547dbcac2d730cd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ruth Asawa (Fondation Beyeler)
 LOCATION:Riehen / Basel (Switzerland)
 DESCRIPTION:Exhibition · 18 Oct 2026 – 10 Jan 2027 · closed Mon & Tue\n
  https://www.fondationbeyeler.ch/\nFeed: Arts\nNotion: https://app.notion.c
- om/3f7ff850d5ef8164870bd27deecf4d4c
+ om/p/3f7ff850d5ef8164870bd27deecf4d4c
 URL:https://www.fondationbeyeler.ch/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-413ff850d5ef81cf91b5f48bb0b6b0a5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270222
 SUMMARY:Die Blauen Reiterinnen (Museum Wiesbaden)
 LOCATION:Museum Wiesbaden
 DESCRIPTION:https://museum-wiesbaden.de/blaue-reiterinnen\nFeed: Arts\nNoti
- on: https://app.notion.com/413ff850d5ef817380b8d46d29c502e4
+ on: https://app.notion.com/p/413ff850d5ef817380b8d46d29c502e4
 URL:https://museum-wiesbaden.de/blaue-reiterinnen
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81bf95a3c201c5822546@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270222
 SUMMARY:Leonor Fini (Schirn)
 LOCATION:Frankfurt am Main (Schirn\, temporary venue in Bockenheim)
 DESCRIPTION:Exhibition · 23 Oct 2026 – 21 Feb 2027\nhttps://www.schirn.d
- e/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81008f89c4e06f7
- 16f98
+ e/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81008f89c4e06
+ f716f98
 URL:https://www.schirn.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef81a5b052eecdec258067@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270201
 SUMMARY:Hans Purrmann als Sammler (mpk)
 LOCATION:Kaiserslautern (mpk)
 DESCRIPTION:https://mpk.de/sonderausstellungen/purrmann-als-sammler/\nFeed:
-  Arts\nNotion: https://app.notion.com/3feff850d5ef81cb9b41c99edb56244d
+  Arts\nNotion: https://app.notion.com/p/3feff850d5ef81cb9b41c99edb56244d
 URL:https://mpk.de/sonderausstellungen/purrmann-als-sammler/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-403ff850d5ef8145860bddb0eeee292b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261026
 SUMMARY:Seligenstädter Herbstmarkt
 LOCATION:Seligenstadt
 DESCRIPTION:Town festival · Autumn market in the old town (2026: 24–25 O
  ct)\nhttps://gewerbe-seligenstadt.de/veranstaltungstermine/\nFeed: Local e
- vents\nNotion: https://app.notion.com/403ff850d5ef814f99a9dc0a9e2ba3b1
+ vents\nNotion: https://app.notion.com/p/403ff850d5ef814f99a9dc0a9e2ba3b1
 URL:https://gewerbe-seligenstadt.de/veranstaltungstermine/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3faff850d5ef8192b665ce8b037f5299@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Heppenheimer Halloweenmarkt – autumn market\, handmade stalls & H
@@ -493,22 +494,22 @@ LOCATION:Heppenheim (Bergstraße)
 DESCRIPTION:Town festival · Sun 25 Oct 2026\, 12:00–18:00\; shops open 1
  3:00–18:00\; Halloween fire until dark.\nhttps://www.heppenheimer-wirtsc
  haftsvereinigung.de/halloweenmarkt\nFeed: Local events\nNotion: https://ap
- p.notion.com/3faff850d5ef8150991eca724a4336a6
+ p.notion.com/p/3faff850d5ef8150991eca724a4336a6
 URL:https://www.heppenheimer-wirtschaftsvereinigung.de/halloweenmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-405ff850d5ef810f9997cd618e790007@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20270301
 SUMMARY:Schule des Sehens – August Sander in Trier (Stadtmuseum Simeonsti
  ft)
 LOCATION:Trier (Stadtmuseum Simeonstift)
 DESCRIPTION:https://museum-trier.de/ausstellungen/vorschau/2026-der-fotogra
- f-august-sander-in-trier/\nFeed: Arts\nNotion: https://app.notion.com/405f
- f850d5ef815bb757ccd00ec22ca8
+ f-august-sander-in-trier/\nFeed: Arts\nNotion: https://app.notion.com/p/40
+ 5ff850d5ef815bb757ccd00ec22ca8
 URL:https://museum-trier.de/ausstellungen/vorschau/2026-der-fotograf-august
  -sander-in-trier/
 CATEGORIES:Arts
@@ -516,7 +517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3faff850d5ef81d99f7df783e3330c59@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261102
 SUMMARY:Gothic Literature Festival – gothic readings in the medieval town
@@ -525,38 +526,38 @@ LOCATION:Bacharach (Middle Rhine)
 DESCRIPTION:Town festival · Thu 29 Oct – Sun 1 Nov 2026\; live audio dra
  ma Sat 31 Oct 19:30 in the Peterskirche\; festival ticket €66. Same week
  end as the booked St. Wendel stay.\nhttps://www.gothic-literature-festival
- .com/\nFeed: Local events\nNotion: https://app.notion.com/3faff850d5ef8160
- 8239f0b00a2a1b17
+ .com/\nFeed: Local events\nNotion: https://app.notion.com/p/3faff850d5ef81
+ 608239f0b00a2a1b17
 URL:https://www.gothic-literature-festival.com/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-402ff850d5ef81d3abfbfcba29984d58@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261101
 SUMMARY:Cochemer Weinherbst\, weekend 1
 LOCATION:Cochem (Mosel)
 DESCRIPTION:Wine festival · Federweißenfest in the festival tent on the E
  ndertplatz with live bands (2026: 30–31 Oct and 6–8 Nov)\nhttps://www.
- cochem.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/40
- 2ff850d5ef8129b277e09a095329cd
+ cochem.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/p/
+ 402ff850d5ef8129b277e09a095329cd
 URL:https://www.cochem.de/kalender/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef8166a5e4c44e9ea7c776@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261103
 SUMMARY:Kappeskerb & Weinlesefest\, Eltville
 LOCATION:Eltville-Hattenheim (Rheingau)
 DESCRIPTION:Wine festival · Late Oct / early Nov (2026: 30 Oct – 2 Nov)\
  nhttps://www.eltville.de/freizeit-tourismus/kultur-veranstaltungen/feste-e
- vents/\nFeed: Local events\nNotion: https://app.notion.com/3f7ff850d5ef81f
- 8825cf8abc6533331
+ vents/\nFeed: Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef8
+ 1f8825cf8abc6533331
 URL:https://www.eltville.de/freizeit-tourismus/kultur-veranstaltungen/feste
  -events/
 CATEGORIES:Local events
@@ -564,29 +565,29 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:place-3f6ff850d5ef81e6ab5ff60873cf18cb@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261102
 SUMMARY:🎃 Halloween in St. Wendel
 LOCATION:Angel's Hotel am Fruchtmarkt\, St. Wendel (Saarland)
 DESCRIPTION:Done: stayed 30 Oct – 1 Nov 2026 at Angel's Hotel am Fruchtma
  rkt (checked out 1 Nov).\nhttps://www.angelshotel-fruchtmarkt.de/\nFeed: L
- ong weekends\nNotion: https://app.notion.com/3f7ff850d5ef8121ae1bfe99a0b8d
- d61
+ ong weekends\nNotion: https://app.notion.com/p/3f7ff850d5ef8121ae1bfe99a0b
+ 8dd61
 URL:https://www.angelshotel-fruchtmarkt.de/
 CATEGORIES:Long weekends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef812bbc6ae160b9002827@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270913
 SUMMARY:Die Unendlichkeit des Raumes (Wilhelm-Hack-Museum)
 LOCATION:Ludwigshafen (Wilhelm-Hack-Museum)
 DESCRIPTION:https://www.wilhelmhack.museum/de/ausstellungen/vorschau/die-un
  endlichkeit-des-raumes-raumkonzepte-in-der-moderne\nFeed: Arts\nNotion: ht
- tps://app.notion.com/3feff850d5ef81fa8bbafd71c287c8ea
+ tps://app.notion.com/p/3feff850d5ef81fa8bbafd71c287c8ea
 URL:https://www.wilhelmhack.museum/de/ausstellungen/vorschau/die-unendlichk
  eit-des-raumes-raumkonzepte-in-der-moderne
 CATEGORIES:Arts
@@ -594,7 +595,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f8ff850d5ef819a93ccfd6d6aed7120@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Halloween in der City – walk-acts\, Zombiegasse\, fire show & liv
@@ -605,7 +606,7 @@ DESCRIPTION:Town festival · Sat 31 Oct 2026\, from 17:00 between Rathaus a
  n until midnight. During the booked St. Wendel stay.\nhttps://www.wochenbl
  att-reporter.de/saarland/c-ausgehen-geniessen/halloween-in-st-wendel-bring
  t-gruselprogramm-fuer-familien-in-die-city_a902921\nFeed: Local events\nNo
- tion: https://app.notion.com/3f8ff850d5ef81ce8c56f587daec4532
+ tion: https://app.notion.com/p/3f8ff850d5ef81ce8c56f587daec4532
 URL:https://www.wochenblatt-reporter.de/saarland/c-ausgehen-geniessen/hallo
  ween-in-st-wendel-bringt-gruselprogramm-fuer-familien-in-die-city_a902921
 CATEGORIES:Local events
@@ -613,14 +614,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef8132baa4cf7ec1903d6b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20270413
 SUMMARY:Séraphine Louis (Centre Pompidou-Metz)
 LOCATION:Metz (France)
 DESCRIPTION:Exhibition · 31 Oct 2026 – 12 Apr 2027\nhttps://www.centrepo
- mpidou-metz.fr/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81
- e0bb9ffe7e2d568c96
+ mpidou-metz.fr/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef
+ 81e0bb9ffe7e2d568c96
 URL:https://www.centrepompidou-metz.fr/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
@@ -628,27 +629,27 @@ END:VEVENT
 BEGIN:VEVENT
 UID:booking-3f7ff850d5ef8101bd1be04e8bf8e03a-cancel-deadline@greta-main-cal
  endar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Decide on SCHÖNIS: free cancellation ends
 LOCATION:SCHÖNIS-Landhotel\, Bad Mitterndorf
 DESCRIPTION:No action needed: Krampus trip called off 31 Oct 2026\; SCHÖNI
  S Bookings row is Cancelled (never booked\, no cost).\nFeed: Bookings\nNot
- ion: https://app.notion.com/3f7ff850d5ef81fb938cd584be5e533d
+ ion: https://app.notion.com/p/3f7ff850d5ef81fb938cd584be5e533d
 CATEGORIES:Bookings
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef8139ac96c9c9dab1b6a9@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20270130
 SUMMARY:Franz Eichenauer Werkschau (Haus des Gastes)
 LOCATION:Bad Kreuznach (Haus des Gastes)
 DESCRIPTION:Mostly weekday mornings.\nhttps://www.rheinhessen.de/en/e-werks
  chau-zum-100-geburtstag-des-malers-franz-eichenauer\nFeed: Arts\nNotion: h
- ttps://app.notion.com/3feff850d5ef816e9062d6eeb2031030
+ ttps://app.notion.com/p/3feff850d5ef816e9062d6eeb2031030
 URL:https://www.rheinhessen.de/en/e-werkschau-zum-100-geburtstag-des-malers
  -franz-eichenauer
 CATEGORIES:Arts
@@ -656,50 +657,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-402ff850d5ef81afb321c4bee4eda692@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Cochem Allerheiligenmarkt
 LOCATION:Cochem (Mosel)
 DESCRIPTION:Tradition · Early November (2026: Wed 4 Nov)\nhttps://www.coch
- em.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/402ff8
- 50d5ef81e080e5c7cb02209898
+ em.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/p/402f
+ f850d5ef81e080e5c7cb02209898
 URL:https://www.cochem.de/kalender/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81f99e3afcdb4067a173@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261109
 SUMMARY:ART COLOGNE 2026
 LOCATION:Köln (Koelnmesse)
 DESCRIPTION:Art fair · Fri 6 – Sun 8 Nov 2026 (vernissage Thu 5 Nov)\nht
- tps://www.artcologne.com/\nFeed: Arts\nNotion: https://app.notion.com/3f7f
- f850d5ef81879fc5fdf40c7cb023
+ tps://www.artcologne.com/\nFeed: Arts\nNotion: https://app.notion.com/p/3f
+ 7ff850d5ef81879fc5fdf40c7cb023
 URL:https://www.artcologne.com/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-402ff850d5ef81578ac9fa01489a6000@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261109
 SUMMARY:Cochemer Weinherbst\, weekend 2
 LOCATION:Cochem (Mosel)
 DESCRIPTION:Wine festival · Federweißenfest in the festival tent on the E
  ndertplatz with live bands (2026: 30–31 Oct and 6–8 Nov)\nhttps://www.
- cochem.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/40
- 2ff850d5ef811681f5fb789af687a3
+ cochem.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/p/
+ 402ff850d5ef811681f5fb789af687a3
 URL:https://www.cochem.de/kalender/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-400ff850d5ef8108bef1f970bc57af1a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261109
 SUMMARY:Martinus-Weinfest St. Martin (closes the Pfalz wine-festival season
@@ -707,69 +708,69 @@ SUMMARY:Martinus-Weinfest St. Martin (closes the Pfalz wine-festival season
 LOCATION:St. Martin (Pfalz)
 DESCRIPTION:Wine festival · Early November (2026: Fri 6 – Sun 8 Nov)\nht
  tps://stmartin.suedlicheweinstrasse.de/veranstaltungen/feste\nFeed: Local 
- events\nNotion: https://app.notion.com/400ff850d5ef81c8ab37fb1e1f86f2e2
+ events\nNotion: https://app.notion.com/p/400ff850d5ef81c8ab37fb1e1f86f2e2
 URL:https://stmartin.suedlicheweinstrasse.de/veranstaltungen/feste
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef819482d9dd78f1bd7d80@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270215
 SUMMARY:75 Jahre subjektive fotografie (Saarlandmuseum)
 LOCATION:Saarbrücken (Moderne Galerie)
 DESCRIPTION:Exhibition · 7 Nov 2026 – 14 Feb 2027\nhttps://www.modernega
- lerie.org/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81059f5
- 9fd98b256c208
+ lerie.org/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81059
+ f59fd98b256c208
 URL:https://www.modernegalerie.org/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-406ff850d5ef816fae9efd04a8708738@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261116
 SUMMARY:La Grande Gare (Festspielhaus Baden-Baden)
 LOCATION:Baden-Baden (Northern Black Forest)
 DESCRIPTION:Music · Festival at the Festspielhaus\, 7–15 Nov 2026\nhttps
  ://www.festspielhaus.de/de/festivals\nFeed: Local events\nNotion: https://
- app.notion.com/406ff850d5ef812180fed857310eca61
+ app.notion.com/p/406ff850d5ef812180fed857310eca61
 URL:https://www.festspielhaus.de/de/festivals
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-405ff850d5ef8199b89bc376011238e6@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270405
 SUMMARY:Lee Ufan – Wolfgang-Hahn-Preis 2026 (Museum Ludwig)
 LOCATION:Köln (Museum Ludwig)
 DESCRIPTION:https://www.museum-ludwig.de/de/ausstellungen/2025\nFeed: Arts\
- nNotion: https://app.notion.com/405ff850d5ef81739b22d33b6e3d0278
+ nNotion: https://app.notion.com/p/405ff850d5ef81739b22d33b6e3d0278
 URL:https://www.museum-ludwig.de/de/ausstellungen/2025
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40cff850d5ef8173b03cc1c98b94bda3@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261109
 SUMMARY:Mosbacher Mittelalter- und Kunsthandwerkermarkt
 LOCATION:Mosbach (Odenwald)
 DESCRIPTION:Medieval · 2026: Sat 7 Nov 11–20\, Sun 8 Nov 11–17\nhttps:
  //www.mosbach.de/erlebnismaerkte\nFeed: Local events\nNotion: https://app.
- notion.com/40cff850d5ef814d90e5fee328f5eec5
+ notion.com/p/40cff850d5ef814d90e5fee328f5eec5
 URL:https://www.mosbach.de/erlebnismaerkte
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40aff850d5ef81c5859dc90162cbc02c@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261110
 SUMMARY:Herborner Martinimarkt – traditional market since 1465 (funfair f
@@ -778,7 +779,7 @@ LOCATION:Herborn (Hesse)
 DESCRIPTION:Town festival · 2nd weekend of Nov\, Sun–Mon (2026: 8–9 No
  v)\nhttps://www.herborn.de/verwaltung/service/interessantes-aktuelles/herb
  orner-martinimarkt-tradition-trifft-lebensfreude/\nFeed: Local events\nNot
- ion: https://app.notion.com/40aff850d5ef81c0b652dcdcdde209ee
+ ion: https://app.notion.com/p/40aff850d5ef81c0b652dcdcdde209ee
 URL:https://www.herborn.de/verwaltung/service/interessantes-aktuelles/herbo
  rner-martinimarkt-tradition-trifft-lebensfreude/
 CATEGORIES:Local events
@@ -786,14 +787,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef8161af9bcac94099a242@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20270215
 SUMMARY:Madeleine Dietz (mpk)
 LOCATION:Kaiserslautern (mpk)
 DESCRIPTION:https://mpk.de/sonderausstellungen/madeleine-dietz-erde-stahl-u
- nd-licht/\nFeed: Arts\nNotion: https://app.notion.com/3feff850d5ef819b851f
- dc05ffbbb405
+ nd-licht/\nFeed: Arts\nNotion: https://app.notion.com/p/3feff850d5ef819b85
+ 1fdc05ffbbb405
 URL:https://mpk.de/sonderausstellungen/madeleine-dietz-erde-stahl-und-licht
  /
 CATEGORIES:Arts
@@ -801,7 +802,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-41aff850d5ef81fcbb0aec0546537037@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20270816
 SUMMARY:Shibui (Museum Angewandte Kunst)
@@ -809,7 +810,7 @@ LOCATION:Frankfurt am Main (Museum Angewandte Kunst)
 DESCRIPTION:Exhibition · 12 Nov 2026 – 15 Aug 2027 · car park behind th
  e museum\nhttps://www.museumangewandtekunst.de/de/newsletter/archiv-2026/d
  er-november-im-museum-angewandte-kunst/\nFeed: Arts\nNotion: https://app.n
- otion.com/41aff850d5ef81e6a2c5cad7d4d4d82d
+ otion.com/p/41aff850d5ef81e6a2c5cad7d4d4d82d
 URL:https://www.museumangewandtekunst.de/de/newsletter/archiv-2026/der-nove
  mber-im-museum-angewandte-kunst/
 CATEGORIES:Arts
@@ -817,105 +818,105 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-413ff850d5ef810a9bc6fef316c640cb@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270503
 SUMMARY:Couleur vivante (Museum Wiesbaden)
 LOCATION:Museum Wiesbaden
 DESCRIPTION:https://museum-wiesbaden.de/vorschau-und-archiv/2026\nFeed: Art
- s\nNotion: https://app.notion.com/413ff850d5ef81c7851adc0a20a77130
+ s\nNotion: https://app.notion.com/p/413ff850d5ef81c7851adc0a20a77130
 URL:https://museum-wiesbaden.de/vorschau-und-archiv/2026
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef8118a969ec7d82da4f74@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270308
 SUMMARY:TANZ! (Kunsthalle Mannheim)
 LOCATION:Mannheim (Kunsthalle)
 DESCRIPTION:Exhibition · 13 Nov 2026 – 7 Mar 2027\nhttps://www.kuma.art/
- \nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8159b97ec393415f7
- 711
+ \nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8159b97ec393415
+ f7711
 URL:https://www.kuma.art/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81eab508db75af245b22@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270201
 SUMMARY:Jean-Marc Bustamante (Ludwig Museum Koblenz)
 LOCATION:Koblenz (Ludwig Museum)
 DESCRIPTION:Exhibition · 15 Nov 2026 – 31 Jan 2027\nhttps://ludwigmuseum
- .org/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81e0a7efd3ec
- 47df652a
+ .org/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81e0a7efd3
+ ec47df652a
 URL:https://ludwigmuseum.org/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81d0a899ed30295a1dfb@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Last day: URBAN ART BIENNALE 2026 (Völklinger Hütte)
 LOCATION:Völklingen (Saarland)
 DESCRIPTION:Big show · running now\, ends Sun 15 Nov 2026\nhttps://voelkli
- nger-huette.org/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8
- 10b8083fb24857cea65
+ nger-huette.org/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5e
+ f810b8083fb24857cea65
 URL:https://voelklinger-huette.org/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-421ff850d5ef81de8f0dcd72ac987135@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20270726
 SUMMARY:Bühne frei für Athena (Liebieghaus)
 LOCATION:Frankfurt am Main (Liebieghaus\, Museumsufer)
 DESCRIPTION:Exhibition · 18 Nov 2026 – 25 Jul 2027 · closed Mon\nhttps:
  //liebieghaus.de/de/ausstellungen/buehne-frei-fuer-athena\nFeed: Arts\nNot
- ion: https://app.notion.com/421ff850d5ef818f83cad4c46772282f
+ ion: https://app.notion.com/p/421ff850d5ef818f83cad4c46772282f
 URL:https://liebieghaus.de/de/ausstellungen/buehne-frei-fuer-athena
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef8191b6efe86c110842fa@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270222
 SUMMARY:Friedemann Hahn sieht Van Gogh (Landesmuseum Mainz)
 LOCATION:Mainz (Landesmuseum)
 DESCRIPTION:https://www.landesmuseum-mainz.de/ausstellungen/work-in-progres
- s\nFeed: Arts\nNotion: https://app.notion.com/3feff850d5ef818d841fc1eaa851
- 6736
+ s\nFeed: Arts\nNotion: https://app.notion.com/p/3feff850d5ef818d841fc1eaa8
+ 516736
 URL:https://www.landesmuseum-mainz.de/ausstellungen/work-in-progress
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3fcff850d5ef81ce867cca97e2e24f48@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261224
 SUMMARY:Rüdesheimer Weihnachtsmarkt der Nationen (old-town lanes)
 LOCATION:Rüdesheim am Rhein (Rheingau)
 DESCRIPTION:Christmas market · 19 Nov – 23 Dec 2026\, daily. Mon–Thu &
   Sun 11–20\, Fri–Sat 11–21.\nhttps://www.ruedesheimer-weihnachtsmark
- t.de/faq/\nFeed: Local events\nNotion: https://app.notion.com/3fcff850d5ef
- 818cb7dbefaac48a0304
+ t.de/faq/\nFeed: Local events\nNotion: https://app.notion.com/p/3fcff850d5
+ ef818cb7dbefaac48a0304
 URL:https://www.ruedesheimer-weihnachtsmarkt.de/faq/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3feff850d5ef81818d9bf7de76d42213@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20270102
 SUMMARY:Salzburger Christkindlmarkt (Dom- & Residenzplatz)
@@ -924,14 +925,14 @@ DESCRIPTION:Christmas market · 19 Nov 2026 – 1 Jan 2027. Mon–Thu 10–
  20:30\, Fri 10–21\, Sat 9–21\, Sun/holidays 9–20:30\; 24 Dec 9–15\
  , 25/26 Dec 11–18\, 31 Dec 10–18\, 1 Jan 11–18.\nhttps://christkindl
  markt.co.at/christkindlmarkt/oeffnungszeiten/\nFeed: Local events\nNotion:
-  https://app.notion.com/3feff850d5ef816b89c2d4e742c9e1ce
+  https://app.notion.com/p/3feff850d5ef816b89c2d4e742c9e1ce
 URL:https://christkindlmarkt.co.at/christkindlmarkt/oeffnungszeiten/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40fff850d5ef81edb17dd534413ca6ca@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261224
 SUMMARY:Alzeyer Weihnachtstreff (Rossmarkt & Fischmarkt)
@@ -939,14 +940,14 @@ LOCATION:Alzey (Rheinhessen)
 DESCRIPTION:Christmas market · Pre-opening 20–21 Nov 2026\; then 23 Nov 
  – 23 Dec and 27–30 Dec 2026\; daily 11–20\nhttps://www.alzey.de/lebe
  n-freizeit/veranstaltungen/weihnachtstreff/\nFeed: Local events\nNotion: h
- ttps://app.notion.com/40fff850d5ef81c6b90af54d528b9126
+ ttps://app.notion.com/p/40fff850d5ef81c6b90af54d528b9126
 URL:https://www.alzey.de/leben-freizeit/veranstaltungen/weihnachtstreff/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-401ff850d5ef8187b533cb810f044cef@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261221
 SUMMARY:Mosel-Weihnachtsmarkt Bernkastel-Kues (medieval old town\, giant Ad
@@ -955,14 +956,14 @@ LOCATION:Bernkastel-Kues (Mosel)
 DESCRIPTION:Christmas market · 20 Nov – 20 Dec 2026 (closed Sun 22 Nov)\
  ; torch swimming 5 Dec\, St Nikolaus 6 Dec\, fireworks 19 Dec\nhttps://www
  .bernkastel.de/weihnachtsmarkt\nFeed: Local events\nNotion: https://app.no
- tion.com/401ff850d5ef8120a76ad9770b44f5de
+ tion.com/p/401ff850d5ef8120a76ad9770b44f5de
 URL:https://www.bernkastel.de/weihnachtsmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81229f2ef7d4b21cbbf7@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270103
 SUMMARY:Mosel-Wein-Nachts-Markt – Germany's only underground Christmas ma
@@ -970,15 +971,15 @@ SUMMARY:Mosel-Wein-Nachts-Markt – Germany's only underground Christmas ma
 LOCATION:Traben-Trarbach (Mosel)
 DESCRIPTION:Christmas market · Late Nov – early Jan\, weekends (2026/27:
   20 Nov – 2 Jan)\nhttps://www.traben-trarbach.de/de/moselweinnachtsmarkt
- .html\nFeed: Local events\nNotion: https://app.notion.com/3f7ff850d5ef8103
- 806ef1b894587c0a
+ .html\nFeed: Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef81
+ 03806ef1b894587c0a
 URL:https://www.traben-trarbach.de/de/moselweinnachtsmarkt.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3feff850d5ef813a85dfc4d9ce56e5ac@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261225
 SUMMARY:Münchner Christkindlmarkt (Marienplatz & Rindermarkt)
@@ -986,7 +987,7 @@ LOCATION:Munich (Marienplatz)
 DESCRIPTION:Christmas market · 20 Nov – 24 Dec 2026. Mon–Sat 10–21\,
   Sun 10–20\, 24 Dec 10–14.\nhttps://www.muenchen.de/veranstaltungen/mu
  enchner-christkindlmarkt-marienplatz\nFeed: Local events\nNotion: https://
- app.notion.com/3feff850d5ef81a2a000fba5dc94e934
+ app.notion.com/p/3feff850d5ef81a2a000fba5dc94e934
 URL:https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-mari
  enplatz
 CATEGORIES:Local events
@@ -994,7 +995,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3feff850d5ef8102b64ccfbcde5c19d5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261223
 SUMMARY:Trierer Weihnachtsmarkt (Hauptmarkt & Domfreihof)
@@ -1002,14 +1003,14 @@ LOCATION:Trier (Mosel)
 DESCRIPTION:Christmas market · 20 Nov – 22 Dec 2026\, closed Sun 22 Nov.
   Mon–Thu 11–20:30\, Fri–Sat 11–22\, Sun 11–20. Official opening 
  Tue 24 Nov 17:00.\nhttps://www.trierer-weihnachtsmarkt.de/\nFeed: Local ev
- ents\nNotion: https://app.notion.com/3feff850d5ef8104be51c00ec85e49a0
+ ents\nNotion: https://app.notion.com/p/3feff850d5ef8104be51c00ec85e49a0
 URL:https://www.trierer-weihnachtsmarkt.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-401ff850d5ef8182807bfc8117615582@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261231
 SUMMARY:Weihnachtsmarkt Bad Münstereifel (historic old town\, Orchheimer T
@@ -1019,7 +1020,7 @@ DESCRIPTION:Christmas market · 20 Nov – 30 Dec 2026 (closed 22 Nov\, 24
  –26 Dec)\; Lichterfest Sun 29 Nov\, Lange Nacht Sat 5 Dec until 22:00\nh
  ttps://www.eifel.info/events/weihnachtsmarkt-bad-muenstereifel-historische
  -altstadt-im-lichterglanz-3\nFeed: Local events\nNotion: https://app.notio
- n.com/401ff850d5ef818394f0d4960aad2ca0
+ n.com/p/401ff850d5ef818394f0d4960aad2ca0
 URL:https://www.eifel.info/events/weihnachtsmarkt-bad-muenstereifel-histori
  sche-altstadt-im-lichterglanz-3
 CATEGORIES:Local events
@@ -1027,7 +1028,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef814281d8d62f38076dec@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261221
 SUMMARY:Weihnachtsmarkt in the old-town lanes (giant Advent calendar\, torc
@@ -1035,8 +1036,8 @@ SUMMARY:Weihnachtsmarkt in the old-town lanes (giant Advent calendar\, torc
 LOCATION:Bernkastel-Kues (Mosel)
 DESCRIPTION:Christmas market · Late Nov – ~20 Dec (2026: 20 Nov – 20 D
  ec)\nhttps://www.bernkastel.de/veranstaltung/weihnachtsmarkt-in-bernkastel
- -kues/event.html\nFeed: Local events\nNotion: https://app.notion.com/3f7ff
- 850d5ef819ebfacdde142642070
+ -kues/event.html\nFeed: Local events\nNotion: https://app.notion.com/p/3f7
+ ff850d5ef819ebfacdde142642070
 URL:https://www.bernkastel.de/veranstaltung/weihnachtsmarkt-in-bernkastel-k
  ues/event.html
 CATEGORIES:Local events
@@ -1044,7 +1045,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-418ff850d5ef8115a421e6a4f85c1f05@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261228
 SUMMARY:Winter Village an der Mosel\, Ellenz-Poltersdorf (opposite Beilstei
@@ -1053,15 +1054,15 @@ LOCATION:Ellenz-Poltersdorf (Mosel)\, opposite Beilstein
 DESCRIPTION:Christmas market · 20 Nov – 27 Dec 2026 at the Mosel Village
   Resort\, on several days each week (fire pits\, mulled wine\, live music)
  \nhttps://moselstern.de/winter-village/weihnachtsmaerkte-an-der-mosel/\nFe
- ed: Local events\nNotion: https://app.notion.com/418ff850d5ef81f8b669e1437
- 30b4d08
+ ed: Local events\nNotion: https://app.notion.com/p/418ff850d5ef81f8b669e14
+ 3730b4d08
 URL:https://moselstern.de/winter-village/weihnachtsmaerkte-an-der-mosel/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41dff850d5ef817f8964cdc3e39e19d1@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261224
 SUMMARY:Esemer Winterzeit – Edesheim Advent (winery Christmas markets)
@@ -1070,7 +1071,8 @@ DESCRIPTION:Christmas market · 21 Nov – 23 Dec 2026: winery markets 21/2
  2 & 28/29 Nov\, Adventsmarkt Fri 4 Dec 18:00 / Sat 5 Dec 15:00\, Glühwein
  zauber 11–13 Dec\, Weingut Erich Braun & Söhne 18–20 Dec\nhttps://www
  .edesheim.de/news/veranstaltungen/details/esemer-winterzeit-2026\nFeed: Lo
- cal events\nNotion: https://app.notion.com/41dff850d5ef81579549fcf82befce8b
+ cal events\nNotion: https://app.notion.com/p/41dff850d5ef81579549fcf82befc
+ e8b
 URL:https://www.edesheim.de/news/veranstaltungen/details/esemer-winterzeit-
  2026
 CATEGORIES:Local events
@@ -1078,22 +1080,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef8173bc7cc7a3c3ced545@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Krampuslauf Schladming
 LOCATION:Schladming (Styria\, Austria)
 DESCRIPTION:Krampus · Sat 21 Nov 2026: entry from 16:00\, procession 19:00
  –22:00. Tickets €8/€5 presale\, €10 at the door\nhttps://krampusla
- uf-schladming.at/\nFeed: Local events\nNotion: https://app.notion.com/3f7f
- f850d5ef8108bb54cf49e7c7ac93
+ uf-schladming.at/\nFeed: Local events\nNotion: https://app.notion.com/p/3f
+ 7ff850d5ef8108bb54cf49e7c7ac93
 URL:https://krampuslauf-schladming.at/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41cff850d5ef812696c1f351e1f1eef5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261221
 SUMMARY:Märchenhafte Weihnachtsburg on Burg Rheinstein (opposite Assmannsh
@@ -1103,27 +1105,27 @@ LOCATION:Burg Rheinstein\, Trechtingshausen (opposite Assmannshausen\, Midd
 DESCRIPTION:Christmas market · Sat & Sun 21 Nov – 20 Dec 2026\, 12:00–
  18:00\; adults €12.50 (tickets at the castle only)\nhttps://www.burg-rhe
  instein.de/weihnachtsburg/\nFeed: Local events\nNotion: https://app.notion
- .com/41cff850d5ef817cbe98d1723a8afb26
+ .com/p/41cff850d5ef817cbe98d1723a8afb26
 URL:https://www.burg-rheinstein.de/weihnachtsburg/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef81df9efbd420b075ee25@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270405
 SUMMARY:Richard Paul Lohse (Wilhelm-Hack-Museum)
 LOCATION:Ludwigshafen (Wilhelm-Hack-Museum)
 DESCRIPTION:https://www.wilhelmhack.museum/de/ausstellungen/vorschau\nFeed:
-  Arts\nNotion: https://app.notion.com/3feff850d5ef81458ed3e67cec0812e6
+  Arts\nNotion: https://app.notion.com/p/3feff850d5ef81458ed3e67cec0812e6
 URL:https://www.wilhelmhack.museum/de/ausstellungen/vorschau
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40aff850d5ef8109a523df8b8d4ac7dd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261231
 SUMMARY:Herborner Weihnachtsmarktplatz (daily from 12:00\, closed 24–26 D
@@ -1132,7 +1134,7 @@ LOCATION:Herborn (Hesse)
 DESCRIPTION:Christmas market · Late Nov–30 Dec (2026: 23 Nov–30 Dec)\n
  https://www.herborn.de/verwaltung/service/interessantes-aktuelles/weihnach
  tsmarktplatz-startet-am-23-november/\nFeed: Local events\nNotion: https://
- app.notion.com/40aff850d5ef815f9bedcf8968b0b104
+ app.notion.com/p/40aff850d5ef815f9bedcf8968b0b104
 URL:https://www.herborn.de/verwaltung/service/interessantes-aktuelles/weihn
  achtsmarktplatz-startet-am-23-november/
 CATEGORIES:Local events
@@ -1140,7 +1142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3fcff850d5ef81a7b108f7952455ad79@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20270111
 SUMMARY:Speyerer Weihnachts- und Neujahrsmarkt (old town before the Kaiserd
@@ -1150,8 +1152,8 @@ DESCRIPTION:Christmas market · 23 Nov 2026 – 10 Jan 2027\, opening Mon 2
  3 Nov 18:00. Food & drink Mon–Thu & Sun 11–21\, Fri–Sat 11–22\; st
  alls daily 11–20. Closed 25/26 Dec.\nhttps://www.speyer.de/de/veranstalt
  ungen/messen-maerkte-und-veranstaltungen/weihnachts-neujahrsmarkt/\nFeed: 
- Local events\nNotion: https://app.notion.com/3fcff850d5ef81d39ab1d44e23194
- 2c0
+ Local events\nNotion: https://app.notion.com/p/3fcff850d5ef81d39ab1d44e231
+ 942c0
 URL:https://www.speyer.de/de/veranstaltungen/messen-maerkte-und-veranstaltu
  ngen/weihnachts-neujahrsmarkt/
 CATEGORIES:Local events
@@ -1159,7 +1161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-410ff850d5ef816db4d5ddeb3c104a68@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261223
 SUMMARY:Weihnachtsmarkt der Kunigunde (Neustadt an der Weinstraße)
@@ -1167,8 +1169,8 @@ LOCATION:Neustadt an der Weinstraße
 DESCRIPTION:Christmas market · 23 Nov – 22 Dec 2026\, daily 11–20\; Ad
  vent-weekend courtyards Fri–Sun\nhttps://www.neustadt.eu/Stadtleben-Kult
  ur-Tourismus/Veranstaltungskalender/Weihnachtszeit/Weihnachtsmarkt-der-Kun
- igunde/\nFeed: Local events\nNotion: https://app.notion.com/410ff850d5ef81
- 34932df58baea18d58
+ igunde/\nFeed: Local events\nNotion: https://app.notion.com/p/410ff850d5ef
+ 8134932df58baea18d58
 URL:https://www.neustadt.eu/Stadtleben-Kultur-Tourismus/Veranstaltungskalen
  der/Weihnachtszeit/Weihnachtsmarkt-der-Kunigunde/
 CATEGORIES:Local events
@@ -1176,7 +1178,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-424ff850d5ef813cab40d2ea32837851@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261228
 SUMMARY:Bad Kissinger Lichterglanz (Christmas market around the Altes Ratha
@@ -1186,14 +1188,14 @@ DESCRIPTION:Christmas market · Tue 24 Nov – Sun 27 Dec 2026\, Sun–Thu
  11–20\, Fri–Sat 11–21 (24 Dec 11–14\, 25/26 Dec 13–20)\; officia
  l opening Fri 27 Nov 17:30 on the Marktplatz\nhttps://badkissingen-erleben
  .de/events/lichterglanz-weihnachtsmarkt/\nFeed: Local events\nNotion: http
- s://app.notion.com/424ff850d5ef81c886bbd6b1757725ed
+ s://app.notion.com/p/424ff850d5ef81c886bbd6b1757725ed
 URL:https://badkissingen-erleben.de/events/lichterglanz-weihnachtsmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-428ff850d5ef811f8226deeb5485edc1@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261221
 SUMMARY:Brettener Weihnachtsmarkt und Winterzauber (historic Marktplatz)
@@ -1202,14 +1204,14 @@ DESCRIPTION:Christmas market · Wed 25 Nov – Sun 20 Dec 2026 on the Markt
  platz\, stalls daily 12–21\, ice rink\; craft market on the Kirchplatz 4
  –6 & 11–13 Dec (Fri 16–20\, Sat/Sun 12–20)\nhttps://www.bretten.de
  /tourismus-kultur-freizeit/veranstaltungen/35805\nFeed: Local events\nNoti
- on: https://app.notion.com/428ff850d5ef8128b592e2e8a7caf5b8
+ on: https://app.notion.com/p/428ff850d5ef8128b592e2e8a7caf5b8
 URL:https://www.bretten.de/tourismus-kultur-freizeit/veranstaltungen/35805
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-423ff850d5ef81ada50cdd3f2a7721bd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261224
 SUMMARY:Weihnachtsmarkt der Träume Bad Hersfeld (Linggplatz\, ice rink\, S
@@ -1219,7 +1221,7 @@ DESCRIPTION:Christmas market · 25 Nov – 23 Dec 2026\, Sun–Thu 12–20\
  , Fri–Sat 12–21 (food & drink one hour longer)\; Kunsthandwerker-Adven
  tsmarkt on the Linggplatz 28–29 Nov\nhttps://www.badhersfeld-tourismus.d
  e/veranstaltungen-events/weihnachtsmarkt\nFeed: Local events\nNotion: http
- s://app.notion.com/423ff850d5ef81b29fb5ef641fea5a43
+ s://app.notion.com/p/423ff850d5ef81b29fb5ef641fea5a43
 URL:https://www.badhersfeld-tourismus.de/veranstaltungen-events/weihnachtsm
  arkt
 CATEGORIES:Local events
@@ -1227,7 +1229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-406ff850d5ef81d0b616c9da01404ee9@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20270107
 SUMMARY:Baden-Badener Christkindelsmarkt
@@ -1235,14 +1237,15 @@ LOCATION:Baden-Baden (Northern Black Forest)
 DESCRIPTION:Christmas market · Kurgarten in front of the Kurhaus\, daily 1
  1–21 (24 & 31 Dec 11–15\, 1 Jan 13–21\, 6 Jan 11–18)\, free entry\
  nhttps://www.baden-baden.com/veranstaltungen/christkindelsmarkt\nFeed: Loc
- al events\nNotion: https://app.notion.com/406ff850d5ef81839531eaaed48ce6ea
+ al events\nNotion: https://app.notion.com/p/406ff850d5ef81839531eaaed48ce6
+ ea
 URL:https://www.baden-baden.com/veranstaltungen/christkindelsmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-422ff850d5ef8164b66bc7d82c2365a9@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261229
 SUMMARY:Ettlinger Sternlesmarkt (old town\, Ferris wheel on the Schlossvorp
@@ -1252,14 +1255,14 @@ DESCRIPTION:Christmas market · Thu 26 Nov – Mon 28 Dec 2026\, daily 11
  –21 (24 Dec 11–14\, closed 25 Dec)\; opening Thu 26 Nov 12:00\; Ferris
   wheel on the Schlossvorplatz opposite Hotel Erbprinz\nhttps://www.ettling
  en.de/maerkte/sternlesmarkt\nFeed: Local events\nNotion: https://app.notio
- n.com/422ff850d5ef818b8674fa664c398120
+ n.com/p/422ff850d5ef818b8674fa664c398120
 URL:https://www.ettlingen.de/maerkte/sternlesmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-428ff850d5ef816689e6d8d597a7a13d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kulturmarkt in der Fruchthalle (Kaiserslautern)
@@ -1267,8 +1270,8 @@ LOCATION:Kaiserslautern (Fruchthalle)
 DESCRIPTION:Craft market · Thu–Sun only around the four Advent weekends 
  (3–6\, 10–13\, 17–20 Dec) · Thu/Fri/Sun 12–19\, Sat 10–19 · fr
  ee\nhttps://www.kaiserslautern.de/tourismus_freizeit_kultur/kultur/kulturm
- arkt/index.html.de\nFeed: Arts\nNotion: https://app.notion.com/428ff850d5e
- f81fd9d64edfc0ab49820
+ arkt/index.html.de\nFeed: Arts\nNotion: https://app.notion.com/p/428ff850d
+ 5ef81fd9d64edfc0ab49820
 URL:https://www.kaiserslautern.de/tourismus_freizeit_kultur/kultur/kulturma
  rkt/index.html.de
 CATEGORIES:Arts
@@ -1276,7 +1279,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-42eff850d5ef81d78045c6d710e5a363@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261221
 SUMMARY:Kurfürstlicher Weihnachtsmarkt Schwetzingen (Schlossplatz & palace
@@ -1286,7 +1289,7 @@ DESCRIPTION:Christmas market · Thu–Sun on the four Advent weekends (26
  –29 Nov\, 3–6\, 10–13\, 17–20 Dec 2026)\; closed Mon–Wed\nhttps:
  //www.schloss-schwetzingen.de/besuchsinformation/veranstaltungen/kurfuerst
  licher-weihnachtsmarkt\nFeed: Local events\nNotion: https://app.notion.com
- /42eff850d5ef81edbdebcbb6bb47ff9c
+ /p/42eff850d5ef81edbdebcbb6bb47ff9c
 URL:https://www.schloss-schwetzingen.de/besuchsinformation/veranstaltungen/
  kurfuerstlicher-weihnachtsmarkt
 CATEGORIES:Local events
@@ -1294,15 +1297,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-40cff850d5ef81faa360fa4f94306fcb@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261222
 SUMMARY:Thomas-Nast-Nikolausmarkt – craft Christmas market (Landau)
 LOCATION:Landau in der Pfalz (Rathausplatz)
 DESCRIPTION:Daily 11–20\, barrier-free\, makers at work.\nhttps://www.sue
  dlicheweinstrasse.de/default-title-3/kunsthandwerklicher-thomas-nast-niko/
- veranstaltung.html\nFeed: Arts\nNotion: https://app.notion.com/40cff850d5e
- f81cb8483ceee169e41ab
+ veranstaltung.html\nFeed: Arts\nNotion: https://app.notion.com/p/40cff850d
+ 5ef81cb8483ceee169e41ab
 URL:https://www.suedlicheweinstrasse.de/default-title-3/kunsthandwerklicher
  -thomas-nast-niko/veranstaltung.html
 CATEGORIES:Arts
@@ -1310,7 +1313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-400ff850d5ef815ab7d0c5366b8579a2@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261221
 SUMMARY:Weihnachtsmarkt Schwäbisch Hall (Marktplatz below St. Michael)
@@ -1318,7 +1321,7 @@ LOCATION:Schwäbisch Hall
 DESCRIPTION:Christmas market · 26 Nov – 20 Dec 2026\, daily from 11:00\;
   opening Thu 26 Nov 18:00\nhttps://www.schwaebischhall.de/de/kultur-touris
  mus/feste-highlights/weihnachtsmarkt\nFeed: Local events\nNotion: https://
- app.notion.com/400ff850d5ef81309d19c0552480a5c1
+ app.notion.com/p/400ff850d5ef81309d19c0552480a5c1
 URL:https://www.schwaebischhall.de/de/kultur-tourismus/feste-highlights/wei
  hnachtsmarkt
 CATEGORIES:Local events
@@ -1326,7 +1329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-421ff850d5ef81328630fafd91214646@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261228
 SUMMARY:Wetzlarer Weihnachtsflair (Domplatz & Schillerplatz\, ice rink\, Ad
@@ -1336,7 +1339,7 @@ DESCRIPTION:Christmas market · Thu 26 Nov – Sun 27 Dec 2026\, daily 11:3
  0–22:30 (closed 24–25 Dec)\; opening Thu 26 Nov 17:00 at the Domplatz\
  ; live music Thursdays\nhttps://www.wetzlar.de/rathaus/aktuelles/pressemit
  teilungen/2026/november/weihnachtsflair-2026-in-wetzlar.php\nFeed: Local e
- vents\nNotion: https://app.notion.com/421ff850d5ef814a90e3f5a600e87bdb
+ vents\nNotion: https://app.notion.com/p/421ff850d5ef814a90e3f5a600e87bdb
 URL:https://www.wetzlar.de/rathaus/aktuelles/pressemitteilungen/2026/novemb
  er/weihnachtsflair-2026-in-wetzlar.php
 CATEGORIES:Local events
@@ -1344,7 +1347,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3fdff850d5ef81f78903cc2aea48edc6@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ahrweiler Weihnachtsmarkt (inside the medieval town wall)
@@ -1353,14 +1356,15 @@ DESCRIPTION:Christmas market · 27 Nov – 20 Dec 2026\, Advent weekends Fr
  i–Sun only (27–29 Nov\, 4–6\, 11–13\, 18–20 Dec). Fri 14–21\, 
  Sat 11–21\, Sun 11–20. Mitternachtsweihnachtsmarkt Sat 12 Dec.\nhttps:
  //www.ahrtal.com/de/events/weihnachtsmarkt-ahrweiler/event.html\nFeed: Loc
- al events\nNotion: https://app.notion.com/3fdff850d5ef813bb9b7f2306232b7f6
+ al events\nNotion: https://app.notion.com/p/3fdff850d5ef813bb9b7f2306232b7
+ f6
 URL:https://www.ahrtal.com/de/events/weihnachtsmarkt-ahrweiler/event.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3faff850d5ef81f79e23c2e36830e301@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261214
 SUMMARY:Altdeutscher Weihnachtsmarkt Bad Wimpfen (three Advent weekends)
@@ -1368,14 +1372,14 @@ LOCATION:Bad Wimpfen (Neckar)
 DESCRIPTION:Christmas market · weekends only: 27–29 Nov\, 4–6 Dec\, 11
  –13 Dec 2026\; Fri–Sat 11:30–21:30\, Sun 11:30–20:00\; opening Fri
   27 Nov 17:00.\nhttps://weihnachtsmarkt-badwimpfen.de/\nFeed: Local events
- \nNotion: https://app.notion.com/3faff850d5ef8196b40af601083aaabc
+ \nNotion: https://app.notion.com/p/3faff850d5ef8196b40af601083aaabc
 URL:https://weihnachtsmarkt-badwimpfen.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3fbff850d5ef814f9ee0d31dc9b3f618@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:Amorbach im Advent / Amorbacher Weihnachtsmarkt (abbey courtyards\,
@@ -1383,15 +1387,15 @@ SUMMARY:Amorbach im Advent / Amorbacher Weihnachtsmarkt (abbey courtyards\,
 LOCATION:Amorbach (Bavarian Odenwald)
 DESCRIPTION:1st Advent weekend 27–29 Nov 2026: Fri 17–21\, Sat 13–21\
  , Sun 11–20.\nhttps://www.amorbach.de/detail/id=5f467617d91dbf4a0d189499
- /\nFeed: Local events\nNotion: https://app.notion.com/3fbff850d5ef816cbc86
- e8a6883d70eb
+ /\nFeed: Local events\nNotion: https://app.notion.com/p/3fbff850d5ef816cbc
+ 86e8a6883d70eb
 URL:https://www.amorbach.de/detail/id=5f467617d91dbf4a0d189499/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3faff850d5ef818aa3ead7882ef9f2fa@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261207
 SUMMARY:Bopparder Weihnachtsmarkt & Lichterzauber (historic Marktplatz)
@@ -1399,8 +1403,8 @@ LOCATION:Boppard (Middle Rhine)
 DESCRIPTION:Christmas market · 27 Nov – 6 Dec 2026\; food Fri–Sat 12
  –22\, Sun–Thu 12–20\; medieval Christmas market on the 2nd Advent we
  ekend.\nhttps://www.boppard-tourismus.de/de/news-events/bopparder-weihnach
- tsmarkt/\nFeed: Local events\nNotion: https://app.notion.com/3faff850d5ef8
- 1d3a40bc360c237895f
+ tsmarkt/\nFeed: Local events\nNotion: https://app.notion.com/p/3faff850d5e
+ f81d3a40bc360c237895f
 URL:https://www.boppard-tourismus.de/de/news-events/bopparder-weihnachtsmar
  kt/
 CATEGORIES:Local events
@@ -1408,7 +1412,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-402ff850d5ef81f88125e9d3e3063972@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Cochemer Weihnachtsmarkt
@@ -1416,22 +1420,22 @@ LOCATION:Cochem (Mosel)
 DESCRIPTION:Christmas market · Old-town squares and lanes\; Mon–Thu & Su
  n 11–19\, Fri–Sat 11–21 (2026: 27 Nov – 20 Dec)\nhttps://www.coche
  m.de/kalender/weihnachtsmarkt-2/\nFeed: Local events\nNotion: https://app.
- notion.com/402ff850d5ef81eebb0bca31fc4c982d
+ notion.com/p/402ff850d5ef81eebb0bca31fc4c982d
 URL:https://www.cochem.de/kalender/weihnachtsmarkt-2/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef814481b1c9f402545b44@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Deidesheimer Advent (Christmas market)
 LOCATION:Deidesheim (Pfalz)
 DESCRIPTION:Christmas market · All four Advent weekends (2026: 27 Nov – 
  20 Dec)\nhttps://www.deidesheim.de/veranstaltungen/weihnachtsmarkt-deidesh
- eimer-advent.html\nFeed: Local events\nNotion: https://app.notion.com/3f7f
- f850d5ef8115b037c725d976db53
+ eimer-advent.html\nFeed: Local events\nNotion: https://app.notion.com/p/3f
+ 7ff850d5ef8115b037c725d976db53
 URL:https://www.deidesheim.de/veranstaltungen/weihnachtsmarkt-deidesheimer-
  advent.html
 CATEGORIES:Local events
@@ -1439,21 +1443,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81ab9f53e1de1850b814@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270215
 SUMMARY:Deltabeben (Kunsthalle Mannheim)
 LOCATION:Mannheim (Kunsthalle)
 DESCRIPTION:Exhibition · 27 Nov 2026 – 14 Feb 2027\nhttps://www.kuma.art
- /\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81b296d9cf6a62bc
- 0706
+ /\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81b296d9cf6a62
+ bc0706
 URL:https://www.kuma.art/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-411ff850d5ef81648db1fc7b8529e6b5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Dürkheimer Advent (Bad Dürkheim)
@@ -1462,7 +1466,7 @@ DESCRIPTION:Christmas market · Advent weekends 27–29 Nov\, 3–6 / 10–
  13 / 17–20 Dec 2026\; Fri 16–21\, Sat 12–21\, Sun 12–20\; Thu from
   2nd Advent\nhttps://www.bad-duerkheim.de/kultur-tourismus/veranstaltungen
  -feste/duerkheimer-advent/\nFeed: Local events\nNotion: https://app.notion
- .com/411ff850d5ef81d3aeb8d9df4dc5409b
+ .com/p/411ff850d5ef81d3aeb8d9df4dc5409b
 URL:https://www.bad-duerkheim.de/kultur-tourismus/veranstaltungen-feste/due
  rkheimer-advent/
 CATEGORIES:Local events
@@ -1470,22 +1474,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81ff922fd927b14d4752@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261224
 SUMMARY:Gengenbacher Adventsmarkt on the historic market square
 LOCATION:Gengenbach (Black Forest\, Kinzig valley)
 DESCRIPTION:Christmas market · Late Nov – 23 Dec (2026: 27 Nov – 23 De
  c)\nhttps://www.gengenbach.info/gengenbach-entdecken/adventskalender-1\nFe
- ed: Local events\nNotion: https://app.notion.com/3f7ff850d5ef81a284e1cb623
- d2b3431
+ ed: Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef81a284e1cb6
+ 23d2b3431
 URL:https://www.gengenbach.info/gengenbach-entdecken/adventskalender-1
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f9ff850d5ef8136b2adfb88cde3663a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261129
 SUMMARY:Heppenheimer Kellerweihnacht – Advent scenes in four old-town cel
@@ -1496,7 +1500,7 @@ DESCRIPTION:Tradition · Fri 27 & Sat 28 Nov 2026\, start 18:45 at the Mars
  0. Cellars only reachable by stairs.\nhttps://www.heppenheim.de/buergerser
  vice-rathaus/aktuelles/pressemitteilungen/2026/kellerweihnacht-zum-8-mal-i
  n-der-heppenheimer-altstadt/\nFeed: Local events\nNotion: https://app.noti
- on.com/3f9ff850d5ef815ab312ee5a9b3f0a5b
+ on.com/p/3f9ff850d5ef815ab312ee5a9b3f0a5b
 URL:https://www.heppenheim.de/buergerservice-rathaus/aktuelles/pressemittei
  lungen/2026/kellerweihnacht-zum-8-mal-in-der-heppenheimer-altstadt/
 CATEGORIES:Local events
@@ -1504,7 +1508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef814f9ac3ecdf4d27049a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:Kunsthandwerkermarkt Speyer
@@ -1512,14 +1516,14 @@ LOCATION:Speyer (Rathaus-Innenhof)
 DESCRIPTION:Craft market · opening weekend Fri 27 – Sun 29 Nov 2026\, th
  en Advent weekends (Fri–Sun) to 20 Dec · Fri from 16:00\, Sat/Sun from 
  11:00\nhttps://www.pfalz.de/de/veranstaltung/kunsthandwerkermarkt-2026\nFe
- ed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8104a050d074f27c3669
+ ed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8104a050d074f27c3669
 URL:https://www.pfalz.de/de/veranstaltung/kunsthandwerkermarkt-2026
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3fbff850d5ef81f6ba39ca63dfdc96fd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ladenburger Weihnachtsmarkt (Marktplatz\, ochre-red huts among half
@@ -1528,7 +1532,7 @@ LOCATION:Ladenburg (Rhine-Neckar)
 DESCRIPTION:All four Advent weekends Fri–Sun from 27 Nov 2026. Fr 18–21
  \, Sa 14–20\, So 12–20.\nhttps://www.ladenburg.de/de/Aktuelles/Veranst
  altungskalender/Weihnachtsmarkt\nFeed: Local events\nNotion: https://app.n
- otion.com/3fbff850d5ef8129b192f0c7905f2461
+ otion.com/p/3fbff850d5ef8129b192f0c7905f2461
 URL:https://www.ladenburg.de/de/Aktuelles/Veranstaltungskalender/Weihnachts
  markt
 CATEGORIES:Local events
@@ -1536,7 +1540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81378956fb3a9154350a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261223
 SUMMARY:Limburger Christkindlmarkt (Kornmarkt\, Neumarkt\, Bahnhofstraße\,
@@ -1545,7 +1549,7 @@ LOCATION:Limburg an der Lahn
 DESCRIPTION:Christmas market · 27 Nov – 22 Dec 2026\nhttps://www.limburg
  .de/Freizeit-Tourismus/Veranstaltungskalender/Limburger-Christkindlmarkt-2
  026.php?FID=3252.3381.1&ModID=11\nFeed: Local events\nNotion: https://app.
- notion.com/3f7ff850d5ef8158b5bdd87fb29f905e
+ notion.com/p/3f7ff850d5ef8158b5bdd87fb29f905e
 URL:https://www.limburg.de/Freizeit-Tourismus/Veranstaltungskalender/Limbur
  ger-Christkindlmarkt-2026.php?FID=3252.3381.1&ModID=11
 CATEGORIES:Local events
@@ -1553,7 +1557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-414ff850d5ef8182bca7e5c37c38b2a0@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Linzer Weihnachtszauber (historic Marktplatz\, all four Advent week
@@ -1562,14 +1566,14 @@ LOCATION:Linz am Rhein (Mittelrhein)
 DESCRIPTION:Christmas market · Advent weekends only: 27–29 Nov\, 4–6 D
  ec\, 11–13 Dec\, 18–20 Dec (Fri 14–20\, Sat–Sun 12–20)\nhttps://
  www.linz.de/weihnachtszauber\nFeed: Local events\nNotion: https://app.noti
- on.com/414ff850d5ef81c4a83bd691202b6983
+ on.com/p/414ff850d5ef81c4a83bd691202b6983
 URL:https://www.linz.de/weihnachtszauber
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41fff850d5ef8183b819e5715ce9ee44@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Marché de Noël de Wissembourg
@@ -1578,29 +1582,29 @@ DESCRIPTION:Christmas market · Fri–Sun only\, 27 Nov – 20 Dec 2026 (Fr
  i 17–20\, Sat 11:30–20\, Sun 11:30–19:30) around the abbey church\; 
  Hans Trapp fire show Fri 27 Nov\, 4 & 11 Dec 18:30\nhttps://www.ville-wiss
  embourg.eu/Actus/Marche-Noel-2026-01002.html\nFeed: Local events\nNotion: 
- https://app.notion.com/41fff850d5ef815ba3c2c9e2bfb4961d
+ https://app.notion.com/p/41fff850d5ef815ba3c2c9e2bfb4961d
 URL:https://www.ville-wissembourg.eu/Actus/Marche-Noel-2026-01002.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef811c9ff7c72bf1e50f97@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Michelstädter Weihnachtsmarkt
 LOCATION:Michelstadt (Odenwald)
 DESCRIPTION:Christmas market · Late Nov – ~20 Dec\, closed Mon/Tue (2026
  : 27 Nov – 20 Dec)\nhttps://www.michelstadt.de/weihnachtsmarkt/\nFeed: L
- ocal events\nNotion: https://app.notion.com/3f7ff850d5ef81d6a4eaf1647eded7
- ee
+ ocal events\nNotion: https://app.notion.com/p/3f7ff850d5ef81d6a4eaf1647ede
+ d7ee
 URL:https://www.michelstadt.de/weihnachtsmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-420ff850d5ef81ae99e2c97f77e3cd12@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Monschauer Weihnachtsmarkt (four Advent weekends in the Fachwerk ol
@@ -1609,15 +1613,15 @@ LOCATION:Monschau (Eifel)
 DESCRIPTION:Christmas market · Fri–Sun only on the four Advent weekends\
  , 27 Nov – 20 Dec 2026 (Fri & Sat 11–21\, Sun 11–20) in the half-tim
  bered old town on the Rur\nhttps://www.monschau.de/tourismus/weihnachtsmar
- kt/\nFeed: Local events\nNotion: https://app.notion.com/420ff850d5ef8102a9
- 45f19ba8f7bc16
+ kt/\nFeed: Local events\nNotion: https://app.notion.com/p/420ff850d5ef8102
+ a945f19ba8f7bc16
 URL:https://www.monschau.de/tourismus/weihnachtsmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-427ff850d5ef8100ab6ccd74230ab031@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261225
 SUMMARY:Montabaurer Weihnachtszauber (Großer Markt before the historic Rat
@@ -1627,8 +1631,8 @@ DESCRIPTION:Christmas market · Fri 27 Nov – Thu 24 Dec 2026 on the Groß
  er Markt\; Advent-calendar window daily at 17:00\, live music Thu–Sun\; 
  Krammarkt 28 Nov\, shops open Sun 29 Nov\, St Nicholas Sat 5 Dec\nhttps://
  www.montabaur.de/presse/pressemitteilungen-aus-2026/november/weihnachtszau
- ber-in-montabaur/\nFeed: Local events\nNotion: https://app.notion.com/427f
- f850d5ef819d8ae5d24db7987020
+ ber-in-montabaur/\nFeed: Local events\nNotion: https://app.notion.com/p/42
+ 7ff850d5ef819d8ae5d24db7987020
 URL:https://www.montabaur.de/presse/pressemitteilungen-aus-2026/november/we
  ihnachtszauber-in-montabaur/
 CATEGORIES:Local events
@@ -1636,22 +1640,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40cff850d5ef8193807cd935119aa5f3@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Mosbacher Weihnachtsmarkt
 LOCATION:Mosbach (Odenwald)
 DESCRIPTION:Christmas market · 2026: 27 Nov–20 Dec\, daily 11–20\; Adv
  ent shopping night Sat 12 Dec\nhttps://www.mosbach.de/mosbacher+weihnachts
- markt\nFeed: Local events\nNotion: https://app.notion.com/40cff850d5ef8112
- 8988fd389d8957d0
+ markt\nFeed: Local events\nNotion: https://app.notion.com/p/40cff850d5ef81
+ 128988fd389d8957d0
 URL:https://www.mosbach.de/mosbacher+weihnachtsmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-412ff850d5ef81049421eed024a85a38@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:Weihnachtsmarkt Annweiler am Trifels
@@ -1660,7 +1664,7 @@ DESCRIPTION:Christmas market · 1st Advent weekend: Fri 27 Nov 17:30–22\,
   Sat 28 Nov 13–22\, Sun 29 Nov 11–19\; Rathausplatz\nhttps://www.toure
  nplaner-rheinland-pfalz.de/de/event/kinderprogramm/weihnachtsmarkt-annweil
  er-am-trifels/811756856/\nFeed: Local events\nNotion: https://app.notion.c
- om/412ff850d5ef816bb45ec37296907f81
+ om/p/412ff850d5ef816bb45ec37296907f81
 URL:https://www.tourenplaner-rheinland-pfalz.de/de/event/kinderprogramm/wei
  hnachtsmarkt-annweiler-am-trifels/811756856/
 CATEGORIES:Local events
@@ -1668,7 +1672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-415ff850d5ef81b8b18de86ee931c679@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:Weihnachtsmarkt Steinau an der Straße (Schloss courtyard\, Kumpen 
@@ -1677,14 +1681,14 @@ LOCATION:Steinau an der Straße (Kinzig valley)
 DESCRIPTION:Christmas market · First Advent weekend (2026: Fri 27 Nov 16
  –21\, Sat 28 Nov 13–21\, Sun 29 Nov 12–19)\nhttps://www.steinau.eu/w
  eihnachtsmarkt-03325.html\nFeed: Local events\nNotion: https://app.notion.
- com/415ff850d5ef81fbba8ed0dc099ccf94
+ com/p/415ff850d5ef81fbba8ed0dc099ccf94
 URL:https://www.steinau.eu/weihnachtsmarkt-03325.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3ffff850d5ef81c98a2ecc6d839623e5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261224
 SUMMARY:Weihnachtsstadt Marburg (Elisabethkirche & Marktplatz markets)
@@ -1693,8 +1697,8 @@ DESCRIPTION:Christmas market · opening Fri 27 Nov 2026 with 'Marburg by Ni
  ght' (from 18:00)\; daily 28 Nov – 23 Dec\, Mon–Sat 11–21\, Sun 12
  –21. Elisabethkirche + Marktplatz/Rathaus markets.\nhttps://www.marburg.
  de/portal/seiten/die-weihnachtsstadt-marburg-900001475-23001.html\nFeed: L
- ocal events\nNotion: https://app.notion.com/3ffff850d5ef81328e23fe8bb45365
- d4
+ ocal events\nNotion: https://app.notion.com/p/3ffff850d5ef81328e23fe8bb453
+ 65d4
 URL:https://www.marburg.de/portal/seiten/die-weihnachtsstadt-marburg-900001
  475-23001.html
 CATEGORIES:Local events
@@ -1702,7 +1706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40bff850d5ef811dbbc2d1bdb237beaa@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Weinheimer Weihnachtsmarkt
@@ -1710,8 +1714,8 @@ LOCATION:Weinheim (Bergstraße)
 DESCRIPTION:Christmas market · Marktplatz\, Advent weekends Fri–Sun (202
  6: 27–29 Nov\, 4–6\, 11–13\, 18–20 Dec) · Fri 16–21\, Sat/Sun 1
  3–21\nhttps://www.weinheim.de/startseite/stadtthemen/weinheimer+weihnach
- tsmarkt.html\nFeed: Local events\nNotion: https://app.notion.com/40bff850d
- 5ef8114a516c080046aaf09
+ tsmarkt.html\nFeed: Local events\nNotion: https://app.notion.com/p/40bff85
+ 0d5ef8114a516c080046aaf09
 URL:https://www.weinheim.de/startseite/stadtthemen/weinheimer+weihnachtsmar
  kt.html
 CATEGORIES:Local events
@@ -1719,37 +1723,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-405ff850d5ef81fe917dfc268ffc9506@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261221
 SUMMARY:Wertheimer Weihnachtsmarkt
 LOCATION:Wertheim
 DESCRIPTION:Christmas market · Marktplatz\, Advent weekends Fri–Sun (202
  6: 27–29 Nov\, 4–6\, 11–13\, 18–20 Dec)\nhttps://www.weihnachtsmar
- kt-wertheim.de/\nFeed: Local events\nNotion: https://app.notion.com/405ff8
- 50d5ef8153849ae487a942c328
+ kt-wertheim.de/\nFeed: Local events\nNotion: https://app.notion.com/p/405f
+ f850d5ef8153849ae487a942c328
 URL:https://www.weihnachtsmarkt-wertheim.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41dff850d5ef8191b1c6d61bec4f92eb@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261207
 SUMMARY:Edenkobener Nikolausmarkt (near Edesheim)
 LOCATION:Edenkoben (Pfalz\, Deutsche Weinstraße)
 DESCRIPTION:Christmas market · Weekends 28–29 Nov & 5–6 Dec 2026\, Sat
   14–20\, Sun 12–20\; opening Sat 28 Nov 16:00\nhttps://edenkoben.de/be
- lzenickelmarkt/\nFeed: Local events\nNotion: https://app.notion.com/41dff8
- 50d5ef81cd9c03fb96ef5244c4
+ lzenickelmarkt/\nFeed: Local events\nNotion: https://app.notion.com/p/41df
+ f850d5ef81cd9c03fb96ef5244c4
 URL:https://edenkoben.de/belzenickelmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef8188b216eb7d9cc0dff0@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261221
 SUMMARY:Freinsheimer Weihnachtsmarkt
@@ -1759,7 +1763,7 @@ DESCRIPTION:Christmas market · Advent weekends Fri–Sun behind the Protes
  9 Nov\, then 4–6\, 11–13 and 18–20 Dec (Fri from 17:00\, Sat from 14
  :00\, Sun from 12:00)\nhttps://www.urlaubsregion-freinsheim.de/de/veransta
  ltung/weihnachtsmarkt-freinsheim\nFeed: Local events\nNotion: https://app.
- notion.com/3f7ff850d5ef813ea935c750b64388a2
+ notion.com/p/3f7ff850d5ef813ea935c750b64388a2
 URL:https://www.urlaubsregion-freinsheim.de/de/veranstaltung/weihnachtsmark
  t-freinsheim
 CATEGORIES:Local events
@@ -1767,7 +1771,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f9ff850d5ef81f09277d01b21e205da@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 SUMMARY:Historischer Weihnachtsmarkt Oberwesel (Marktplatz\, Rathausstraße
@@ -1776,7 +1780,7 @@ LOCATION:Oberwesel (Middle Rhine)
 DESCRIPTION:Christmas market · First Advent weekend (2026: Sat 28 – Sun 
  29 Nov)\; programme to follow\nhttps://oberwesel.de/tourismus/veranstaltun
  gshighlights/historischer-weihnachtsmarkt/\nFeed: Local events\nNotion: ht
- tps://app.notion.com/3f9ff850d5ef81fa91dbda1be612cd90
+ tps://app.notion.com/p/3f9ff850d5ef81fa91dbda1be612cd90
 URL:https://oberwesel.de/tourismus/veranstaltungshighlights/historischer-we
  ihnachtsmarkt/
 CATEGORIES:Local events
@@ -1784,35 +1788,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-413ff850d5ef81b6bc65cdba4c6035fd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261224
 SUMMARY:Keramik im Advent (Höhr-Grenzhausen)
 LOCATION:Keramikmuseum Westerwald\, Höhr-Grenzhausen
 DESCRIPTION:https://natur-kultur-keramik.de/keramik-im-advent-2026/\nFeed: 
- Arts\nNotion: https://app.notion.com/413ff850d5ef81e7860ddfa858640527
+ Arts\nNotion: https://app.notion.com/p/413ff850d5ef81e7860ddfa858640527
 URL:https://natur-kultur-keramik.de/keramik-im-advent-2026/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-417ff850d5ef81748a50c2a823aee6f5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 SUMMARY:Meisenheimer Weihnachtsmarkt (historic old town)
 LOCATION:Meisenheim (Glan)
 DESCRIPTION:Christmas market · First Advent weekend (2026: Sat 28 – Sun 
  29 Nov) in the old town\nhttps://blickpunkt-meisenheim.de/maerkte\nFeed: L
- ocal events\nNotion: https://app.notion.com/417ff850d5ef8168950ffe7880f44e
- a5
+ ocal events\nNotion: https://app.notion.com/p/417ff850d5ef8168950ffe7880f4
+ 4ea5
 URL:https://blickpunkt-meisenheim.de/maerkte
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-410ff850d5ef8109a2dae434426acb6a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261221
 SUMMARY:Romantischer Weihnachtsmarkt Bad Münster am Stein (Kurpark)
@@ -1820,8 +1824,8 @@ LOCATION:Bad Münster am Stein-Ebernburg
 DESCRIPTION:Christmas market · Advent weekends 28–29 Nov\, 5–6 / 12–
  13 / 19–20 Dec 2026\; typically 14–21\; free entry\nhttps://www.meine-
  stadt-bad-kreuznach.de/veranstaltung/romantischer-weihnachtsmarkt-bad-muen
- ster-2026/\nFeed: Local events\nNotion: https://app.notion.com/410ff850d5e
- f81c4a97cfbdbf394a912
+ ster-2026/\nFeed: Local events\nNotion: https://app.notion.com/p/410ff850d
+ 5ef81c4a97cfbdbf394a912
 URL:https://www.meine-stadt-bad-kreuznach.de/veranstaltung/romantischer-wei
  hnachtsmarkt-bad-muenster-2026/
 CATEGORIES:Local events
@@ -1829,7 +1833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-418ff850d5ef8168a4cdc849d9a04c0a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261221
 SUMMARY:Schlitzer Burgenweihnacht (below the 'world's largest Christmas can
@@ -1838,14 +1842,14 @@ LOCATION:Schlitz (Vogelsberg)
 DESCRIPTION:Christmas market · All four Advent weekends\, Sat–Sun 12–2
  0 (2026: 28–29 Nov\, 5–6 Dec\, 12–13 Dec\, 19–20 Dec)\nhttps://www
  .schlitz.de/tourismus/feste-maerkte/burgenweihnacht/\nFeed: Local events\n
- Notion: https://app.notion.com/418ff850d5ef81499527dbedec9054ae
+ Notion: https://app.notion.com/p/418ff850d5ef81499527dbedec9054ae
 URL:https://www.schlitz.de/tourismus/feste-maerkte/burgenweihnacht/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-403ff850d5ef811ead15f717eb459897@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261221
 SUMMARY:Seligenstädter Adventsmarkt
@@ -1853,14 +1857,14 @@ LOCATION:Seligenstadt
 DESCRIPTION:Christmas market · Marktplatz in the old town\; Mon–Thu 15
  –20\, Fri 15–21\, Sat 11–21\, Sun 12–20 (2026: 28 Nov – 20 Dec)\
  nhttps://gewerbe-seligenstadt.de/adventsmarkt/\nFeed: Local events\nNotion
- : https://app.notion.com/403ff850d5ef815eb2b9f8dd674c82a4
+ : https://app.notion.com/p/403ff850d5ef815eb2b9f8dd674c82a4
 URL:https://gewerbe-seligenstadt.de/adventsmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41eff850d5ef8152ac37d6c2270972e7@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 SUMMARY:Traditioneller Weihnachtsmarkt im Kloster Hornbach
@@ -1869,7 +1873,7 @@ DESCRIPTION:Christmas market · Sat 28 Nov from 14:00\, Sun 29 Nov 12–18
  (2026)\; about 30 exhibitors in the monastery hotel grounds\; entry €5 i
  ncl. €2 food voucher\nhttps://www.kloster-hornbach.de/veranstaltungskale
  nder/traditioneller-weihnachtsmarkt\nFeed: Local events\nNotion: https://a
- pp.notion.com/41eff850d5ef81178daaf72d7b0ca599
+ pp.notion.com/p/41eff850d5ef81178daaf72d7b0ca599
 URL:https://www.kloster-hornbach.de/veranstaltungskalender/traditioneller-w
  eihnachtsmarkt
 CATEGORIES:Local events
@@ -1877,7 +1881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41bff850d5ef814e9caec02988aa7526@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Weihnachtsmarkt Neckarzimmern (historic Rathaus\, below Burg Hornbe
@@ -1886,8 +1890,8 @@ LOCATION:Neckarzimmern (Neckar valley\, near Mosbach)
 DESCRIPTION:Christmas market · Sat 28 Nov 2026 from 16:00 at the historic 
  Rathaus (small village market)\nhttps://www.nussbaum.de/entdecken/news/wei
  hnachtsmarkt-in-neckarzimmern-am-samstag-28-11-2026-ab-16-00-uhr-3801645\n
- Feed: Local events\nNotion: https://app.notion.com/41bff850d5ef81dcaba0da9
- 97fce81e5
+ Feed: Local events\nNotion: https://app.notion.com/p/41bff850d5ef81dcaba0d
+ a997fce81e5
 URL:https://www.nussbaum.de/entdecken/news/weihnachtsmarkt-in-neckarzimmern
  -am-samstag-28-11-2026-ab-16-00-uhr-3801645
 CATEGORIES:Local events
@@ -1895,7 +1899,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-400ff850d5ef813aa903d87070d650b5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtsmarkt St. Martin (around the Alte Kellerei\, three Advent
@@ -1904,30 +1908,30 @@ LOCATION:St. Martin (Pfalz)
 DESCRIPTION:Christmas market · Weekends only: 28–29 Nov\, 5–6 Dec\, 12
  –13 Dec 2026\; Sat 13:00–20:00\, Sun 12:00–20:00\; opening Sat 28 No
  v 17:30\nhttps://www.pfalz.de/de/veranstaltung/weihnachtsmarkt-st-martin\n
- Feed: Local events\nNotion: https://app.notion.com/400ff850d5ef81bdbf12ec5
- 1b077c507
+ Feed: Local events\nNotion: https://app.notion.com/p/400ff850d5ef81bdbf12e
+ c51b077c507
 URL:https://www.pfalz.de/de/veranstaltung/weihnachtsmarkt-st-martin
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-421ff850d5ef8129bc3ec917aecd0213@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270524
 SUMMARY:Wil Lofy: In Patagonia (Villa Vauban Luxembourg)
 LOCATION:Luxembourg City (Villa Vauban)
 DESCRIPTION:Exhibition · 28 Nov 2026 – 23 May 2027 · watercolours & dri
  ftwood · closed Tue\nhttps://villavauban.lu/news/programme-dexposition-20
- 26-2027/\nFeed: Arts\nNotion: https://app.notion.com/421ff850d5ef81fc8847d
- bca490d00c3
+ 26-2027/\nFeed: Arts\nNotion: https://app.notion.com/p/421ff850d5ef81fc884
+ 7dbca490d00c3
 URL:https://villavauban.lu/news/programme-dexposition-2026-2027/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40eff850d5ef81f1a4eae9b1963fb813@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Zeller Adventsmarkt & Märchenumzug (Zell\, Mosel)
@@ -1935,14 +1939,14 @@ LOCATION:Zell (Mosel)
 DESCRIPTION:Christmas market · Sat 28 Nov 2026 from 13:00\, Märchenumzug 
  17:30 through the old town\; Marktplatz & Rathaus\nhttps://www.zellerland.
  de/event/adventsmarkt-in-zell-mosel\nFeed: Local events\nNotion: https://a
- pp.notion.com/40eff850d5ef81d09a69df291a828111
+ pp.notion.com/p/40eff850d5ef81d09a69df291a828111
 URL:https://www.zellerland.de/event/adventsmarkt-in-zell-mosel
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3feff850d5ef819db5a4d496772207eb@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261207
 SUMMARY:Büdinger Weihnachtszauber (old town + medieval market)
@@ -1950,21 +1954,21 @@ LOCATION:Büdingen (Wetterau\, Hesse)
 DESCRIPTION:Christmas market · Wed 2 – Sun 6 Dec 2026. Wed–Thu 15–21
  \, Fri 15–22\, Sat 13–22\, Sun 11–20. Medieval Christmas market at t
  he Oberhof.\nhttps://www.stadt-buedingen.de/weihnachtszauber\nFeed: Local 
- events\nNotion: https://app.notion.com/3feff850d5ef812cbccff9ebe05c1032
+ events\nNotion: https://app.notion.com/p/3feff850d5ef812cbccff9ebe05c1032
 URL:https://www.stadt-buedingen.de/weihnachtszauber
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef811d8fa3c6c9179d3ab6@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270315
 SUMMARY:Chodowiecki – Menschen. Mode. Moral. (Landesmuseum Mainz)
 LOCATION:Mainz (Landesmuseum)
 DESCRIPTION:https://www.landesmuseum-mainz.de/ausstellungen/nikolaus-chodow
- iecki-menschen-mode-moral\nFeed: Arts\nNotion: https://app.notion.com/3fef
- f850d5ef81338046f0e627e69e68
+ iecki-menschen-mode-moral\nFeed: Arts\nNotion: https://app.notion.com/p/3f
+ eff850d5ef81338046f0e627e69e68
 URL:https://www.landesmuseum-mainz.de/ausstellungen/nikolaus-chodowiecki-me
  nschen-mode-moral
 CATEGORIES:Arts
@@ -1972,21 +1976,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81c0b97aed0154cae229@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20270301
 SUMMARY:SurFace (Städel)
 LOCATION:Frankfurt am Main (Städel Museum)
 DESCRIPTION:Exhibition · 2 Dec 2026 – 28 Feb 2027\nhttps://www.staedelmu
- seum.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8150b49df
- 8efc81c4c0b
+ seum.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8150b49
+ df8efc81c4c0b
 URL:https://www.staedelmuseum.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-42cff850d5ef812784fcca94527749da@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261207
 SUMMARY:Glutenfreier Weihnachtsmarkt Sasbachwalden (Kurpark\, 1st & 2nd Adv
@@ -1997,30 +2001,30 @@ DESCRIPTION:Christmas market · Thu 3 & Fri 4 Dec 17–21\, Sat 5 Dec 11–
  y's largest 100% gluten-free Christmas market\, about two dozen stalls · 
  stay: Der Engel\, half-timbered inn of 1764 in the village centre (from 
  €155 incl. breakfast\; parking not stated)\nhttps://www.glutenfreier-wei
- hnachtsmarkt.de/\nFeed: Local events\nNotion: https://app.notion.com/42cff
- 850d5ef813aa6facc444a87957e
+ hnachtsmarkt.de/\nFeed: Local events\nNotion: https://app.notion.com/p/42c
+ ff850d5ef813aa6facc444a87957e
 URL:https://www.glutenfreier-weihnachtsmarkt.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-404ff850d5ef81eb9d76c107bf30f282@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Alsfelder Weihnachtsmarkt
 LOCATION:Alsfeld
 DESCRIPTION:Christmas market · Marktplatz\, free entry (2026: 4–13 Dec)\
  nhttps://www.alsfeld.de/veranstaltung/alsfelder-weihnachtsmarkt-2/\nFeed: 
- Local events\nNotion: https://app.notion.com/404ff850d5ef8187b401c67e2d723
- 434
+ Local events\nNotion: https://app.notion.com/p/404ff850d5ef8187b401c67e2d7
+ 23434
 URL:https://www.alsfeld.de/veranstaltung/alsfelder-weihnachtsmarkt-2/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-426ff850d5ef8102b6f6fa6a09ed9688@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Blieskasteler Christkindmarkt (Baroque Paradeplatz and historic mar
@@ -2031,7 +2035,7 @@ DESCRIPTION:Christmas market · Fri 4 – Sun 6 Dec 2026 (Fri 16–21\, Sat
  in the historic market hall in the Rathaus of the Baroque old town\nhttps:
  //www.blieskastel.de/stadt/aktuelles/veranstaltungen-der-stadt-blieskastel
  /termindetail/blieskasteler-christkindmarkt-6-1-1\nFeed: Local events\nNot
- ion: https://app.notion.com/426ff850d5ef8143aa60c23961b93585
+ ion: https://app.notion.com/p/426ff850d5ef8143aa60c23961b93585
 URL:https://www.blieskastel.de/stadt/aktuelles/veranstaltungen-der-stadt-bl
  ieskastel/termindetail/blieskasteler-christkindmarkt-6-1-1
 CATEGORIES:Local events
@@ -2039,7 +2043,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef814db294cb33f0338236@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Bärbele- und Klausentreiben Sonthofen
@@ -2047,8 +2051,8 @@ LOCATION:Sonthofen\, Oberallgäu (Bavaria)
 DESCRIPTION:Krampus · Fri 4 Dec Bärbeletreiben\; Sat 5 & Sun 6 Dec Klause
  ntreiben\, evenings from ~18:30–20:00 until ~22:00\nhttps://www.stadt-so
  nthofen.de/kultur-freizeit/tradition-und-brauchtum/klausentreiben/\nFeed: 
- Local events\nNotion: https://app.notion.com/3f7ff850d5ef816bab78d23836dd5
- fb6
+ Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef816bab78d23836d
+ d5fb6
 URL:https://www.stadt-sonthofen.de/kultur-freizeit/tradition-und-brauchtum/
  klausentreiben/
 CATEGORIES:Local events
@@ -2056,7 +2060,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-412ff850d5ef81a0aba9e80a1cbc27c5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Christkindlmarkt Kirchheimbolanden
@@ -2065,7 +2069,8 @@ DESCRIPTION:Christmas market · 2nd Advent weekend: Fri 4 Dec 17–21\, Sat
   5 Dec 14–21\, Sun 6 Dec 13–20\; 50+ stalls in the baroque old town in
  side the town wall\nhttps://visit-kirchheimbolanden.de/events-archiv/chris
  tkindlmarkt-kirchheimbolanden-drei-tage-voller-weihnachtszauber/\nFeed: Lo
- cal events\nNotion: https://app.notion.com/412ff850d5ef81bd803aeb8b350b6739
+ cal events\nNotion: https://app.notion.com/p/412ff850d5ef81bd803aeb8b350b6
+ 739
 URL:https://visit-kirchheimbolanden.de/events-archiv/christkindlmarkt-kirch
  heimbolanden-drei-tage-voller-weihnachtszauber/
 CATEGORIES:Local events
@@ -2073,7 +2078,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f9ff850d5ef817e96b9c882dd017105@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:Idsteiner Weihnachtsmarkt (old town\, Rathaus & Löherplatz)
@@ -2081,7 +2086,7 @@ LOCATION:Idstein (Taunus)
 DESCRIPTION:Christmas market · Fri 4 Dec 17:00–22:00\, Sat 5 Dec 11:00
  –22:00\, Sun 6 Dec 11:00–20:00 (2026)\nhttps://www.idstein.de/kalender
  /2026/dezember/2026-12-04-idsteiner-weihnachtsmarkt/\nFeed: Local events\n
- Notion: https://app.notion.com/3f9ff850d5ef81fa96a2f8c6e5ce19af
+ Notion: https://app.notion.com/p/3f9ff850d5ef81fa96a2f8c6e5ce19af
 URL:https://www.idstein.de/kalender/2026/dezember/2026-12-04-idsteiner-weih
  nachtsmarkt/
 CATEGORIES:Local events
@@ -2089,7 +2094,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-411ff850d5ef817e86ffcb772984a8df@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:Ingelheimer Weihnachtsmarkt an der Burgkirche
@@ -2097,22 +2102,22 @@ LOCATION:Ingelheim am Rhein
 DESCRIPTION:Christmas market · Advent weekends 4–6 / 11–13 / 18–20 D
  ec 2026\; Fri 17–22\, Sat 15–22\, Sun 14–20\; free entry\nhttps://we
  ihnachtsmarkt-an-der-burgkirche.de/\nFeed: Local events\nNotion: https://a
- pp.notion.com/411ff850d5ef81ec9c13c2f856cd53dd
+ pp.notion.com/p/411ff850d5ef81ec9c13c2f856cd53dd
 URL:https://weihnachtsmarkt-an-der-burgkirche.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41aff850d5ef81d987bbee091f4f116b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Kauber Nikolausmarkt (Metzgergasse & Zollplatz)
 LOCATION:Kaub (Middle Rhine)
 DESCRIPTION:Christmas market · Fri 4 Dec 2026 from 16:00\, Metzgergasse an
  d Zollplatz\nhttps://kaub.welterbe-mittelrheintal.de/veranstaltungen/veran
- staltungen-kaub\nFeed: Local events\nNotion: https://app.notion.com/41aff8
- 50d5ef81d6b6f0d32fcd4e8f83
+ staltungen-kaub\nFeed: Local events\nNotion: https://app.notion.com/p/41af
+ f850d5ef81d6b6f0d32fcd4e8f83
 URL:https://kaub.welterbe-mittelrheintal.de/veranstaltungen/veranstaltungen
  -kaub
 CATEGORIES:Local events
@@ -2120,7 +2125,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-419ff850d5ef8145ae69d3e3bbbd38c1@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Lauterbacher Weihnachtsmarkt (Hohhaus-Garten\, two Advent weekends)
@@ -2129,7 +2134,7 @@ DESCRIPTION:Christmas market · 2nd & 3rd Advent weekends\, Fri 15–22\, S
  at 12–22\, Sun 12–20 (2026: Fri 4 – Sun 6 Dec and Fri 11 – Sun 13 
  Dec)\nhttps://www.lauterbach-hessen.de/unsere-stadt/veranstaltungen/feste-
  maerkte/weihnachtsmarkt.html\nFeed: Local events\nNotion: https://app.noti
- on.com/419ff850d5ef8199bcbff00e8431766c
+ on.com/p/419ff850d5ef8199bcbff00e8431766c
 URL:https://www.lauterbach-hessen.de/unsere-stadt/veranstaltungen/feste-mae
  rkte/weihnachtsmarkt.html
 CATEGORIES:Local events
@@ -2137,7 +2142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-425ff850d5ef8117800bc863e1a7821f@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Lohrer Schneewittchen-Weihnachtsmarkt (Lohrer Parkanlage\, Schlossp
@@ -2147,14 +2152,14 @@ DESCRIPTION:Christmas market · Fri 4 – Sun 13 Dec 2026\; opening Fri 4 D
  ec 16–21\, then Sun–Thu 11:30–20\, Fri–Sat 11:30–21 (some stalls
   open later)\, in the illuminated Lohrer Parkanlage by the Schlossplatz\nh
  ttps://www.lohr.de/tourismus/weihnachtsmarkt\nFeed: Local events\nNotion: 
- https://app.notion.com/425ff850d5ef8199977ff66c98d00a6a
+ https://app.notion.com/p/425ff850d5ef8199977ff66c98d00a6a
 URL:https://www.lohr.de/tourismus/weihnachtsmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef810ea4f8d935ebcee174@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:Miltenberger Weihnachtsmarkt (Altes Rathaus\, Schnatterloch\, Milde
@@ -2162,14 +2167,14 @@ SUMMARY:Miltenberger Weihnachtsmarkt (Altes Rathaus\, Schnatterloch\, Milde
 LOCATION:Miltenberg (Main)
 DESCRIPTION:Christmas market · Three Advent weekends (2026: 4–6\, 11–1
  3 & 18–20 Dec)\nhttps://miltenberg.info/weihnachtsmarkt/\nFeed: Local ev
- ents\nNotion: https://app.notion.com/3f7ff850d5ef818a8931fa1308aaa346
+ ents\nNotion: https://app.notion.com/p/3f7ff850d5ef818a8931fa1308aaa346
 URL:https://miltenberg.info/weihnachtsmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-407ff850d5ef8172b828d2dedfce4d87@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Saarburger Christkindlmarkt
@@ -2177,34 +2182,16 @@ LOCATION:Saarburg (Mosel)
 DESCRIPTION:Christmas market · 4–6 & 11–13 Dec at the Buttermarkt by t
  he waterfall (Fri 15–21\, Sat/Sun 13–21)\; St Nicholas 5 & 13 Dec\nhtt
  ps://www.saar-obermosel.de/veranstaltungen/saarburger-christkindlmarkt/eve
- nt.html\nFeed: Local events\nNotion: https://app.notion.com/407ff850d5ef81
- c6861dd8216b7b3e73
+ nt.html\nFeed: Local events\nNotion: https://app.notion.com/p/407ff850d5ef
+ 81c6861dd8216b7b3e73
 URL:https://www.saar-obermosel.de/veranstaltungen/saarburger-christkindlmar
  kt/event.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:page-40aff850d5ef81f0b171f7015283a99a@greta-main-calendar
-DTSTAMP:20261206T063130Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261214
-SUMMARY:St. Wendel Christmas & Medieval Market
-LOCATION:Altstadt around Rathaus & Basilika\, medieval market in the Mott\,
-  St. Wendel
-DESCRIPTION:Mon–Thu 11–20\, Fri–Sun 11–21\, free. Krampus trip is o
- ff. Colin prefers a weekday (4–11 Dec)\; easiest is Thu 10→Fri 11 Dec 
- at Angel's am Fruchtmarkt (~€173). Hotel ideas on the Halloween in St. W
- endel page.\nhttps://www.sankt-wendel.de/tourismus/maerkte/weihnachtsmarkt
- /\nFeed: Local events\nNotion: https://app.notion.com/40aff850d5ef81f0b171
- f7015283a99a
-URL:https://www.sankt-wendel.de/tourismus/maerkte/weihnachtsmarkt/
-CATEGORIES:Local events
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:event-3f9ff850d5ef814990f3db09f891bffe@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:St. Wendeler Weihnachts- & Mittelaltermarkt (150+ stalls\, fire sho
@@ -2213,14 +2200,14 @@ LOCATION:St. Wendel (Saarland)
 DESCRIPTION:Christmas market · Fri 4 – Sun 13 Dec 2026\; Mon–Thu 11–
  20\, Fri–Sun 11–21\; night watchman tour daily from 19:00\nhttps://www
  .sankt-wendel.de/tourismus/maerkte/weihnachtsmarkt/\nFeed: Local events\nN
- otion: https://app.notion.com/3f9ff850d5ef8103bceef324d8cc7f6d
+ otion: https://app.notion.com/p/3f9ff850d5ef8103bceef324d8cc7f6d
 URL:https://www.sankt-wendel.de/tourismus/maerkte/weihnachtsmarkt/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3ffff850d5ef8136807df83c015124c8@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtlicher Karolinenmarkt Bad Bergzabern (two Advent weekends)
@@ -2228,29 +2215,29 @@ LOCATION:Bad Bergzabern (Südliche Weinstraße)
 DESCRIPTION:Christmas market · weekends only: 4–6 Dec and 11–13 Dec 20
  26\; Fri 15–21\, Sat 12–21\, Sun 12–20. Castle courtyard next to the
   Schlosshotel.\nhttps://www.pfalz.de/de/veranstaltung/weihnachtlicher-karo
- linenmarkt\nFeed: Local events\nNotion: https://app.notion.com/3ffff850d5e
- f8118a123e8913885d589
+ linenmarkt\nFeed: Local events\nNotion: https://app.notion.com/p/3ffff850d
+ 5ef8118a123e8913885d589
 URL:https://www.pfalz.de/de/veranstaltung/weihnachtlicher-karolinenmarkt
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-41eff850d5ef81d8a76ae4d5c3c6d086@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261214
 SUMMARY:Zweibrücker Weihnachtsmarkt (near Hornbach)
 LOCATION:Zweibrücken (Alexanderplatz)
 DESCRIPTION:Christmas market · Weekends 4–6 & 11–13 Dec 2026 only\; Fr
  i 17–21\, Sat/Sun 11–21\nhttps://weihnachtsmarkt-zw.de/\nFeed: Local e
- vents\nNotion: https://app.notion.com/41eff850d5ef811aa87fc1ce7a798bed
+ vents\nNotion: https://app.notion.com/p/41eff850d5ef811aa87fc1ce7a798bed
 URL:https://weihnachtsmarkt-zw.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:place-3f7ff850d5ef8116b12fc98dc33aebd2@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261207
 SUMMARY:👹 Krampusnacht in Bad Mitterndorf
@@ -2259,14 +2246,14 @@ DESCRIPTION:CALLED OFF 31 Oct 2026: Colin said 'We aren't doing Krampus thi
  s year'. Nothing was booked (SCHÖNIS never confirmed). Kept as an idea fo
  r a future year. 4–6 Dec is now free (e.g. St. Wendel Christmas market\,
   4–13 Dec).\nhttps://www.nikolospiel.at/auffuehrungsorte/\nFeed: Long we
- ekends\nNotion: https://app.notion.com/3f8ff850d5ef81a2bf58fdc55f77f1f0
+ ekends\nNotion: https://app.notion.com/p/3f8ff850d5ef81a2bf58fdc55f77f1f0
 URL:https://www.nikolospiel.at/auffuehrungsorte/
 CATEGORIES:Long weekends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-418ff850d5ef818ab45dd753ed450942@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Advent in St. Goar (Weingut Philipps-Mühle\, Pferdestall Werlau\, 
@@ -2275,15 +2262,15 @@ LOCATION:St. Goar (Middle Rhine)
 DESCRIPTION:Christmas market · 2nd Advent weekend (2026: Sat 5 – Sun 6 D
  ec)\; Philipps-Mühle Sat 15–21\, Sun 11–19\; Aries am Rhein 12–18 (
  again 12–13 Dec)\nhttps://www.stadt-st-goar.de/en/advent-time-in-sankt-g
- oar/\nFeed: Local events\nNotion: https://app.notion.com/418ff850d5ef8147a
- e7cd93da9e1d182
+ oar/\nFeed: Local events\nNotion: https://app.notion.com/p/418ff850d5ef814
+ 7ae7cd93da9e1d182
 URL:https://www.stadt-st-goar.de/en/advent-time-in-sankt-goar/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef8167b89ed8c8f104cae6@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Bad Mitterndorfer Nikolospiel
@@ -2291,15 +2278,15 @@ LOCATION:Bad Mitterndorf\, Ausseerland (Styria\, Austria)
 DESCRIPTION:Krampus · Sat 5 Dec 2026: 17:00 Krungl → 18:15 Zauchenwirt 
  → 19:00 Tauplitzalm Alpenstraße car park → 20:00 Hotel Grimmingblick 
  → 20:45 devotion → 21:00 Hauptplatz\nhttps://www.nikolospiel.at/auffue
- hrungsorte/\nFeed: Local events\nNotion: https://app.notion.com/3f7ff850d5
- ef8120bf1ceb5f233cb9f0
+ hrungsorte/\nFeed: Local events\nNotion: https://app.notion.com/p/3f7ff850
+ d5ef8120bf1ceb5f233cb9f0
 URL:https://www.nikolospiel.at/auffuehrungsorte/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40dff850d5ef81a780c5fa228328d151@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Bad Orber Weihnachtsmarkt (historic old town & Salinenplatz)
@@ -2307,15 +2294,15 @@ LOCATION:Bad Orb (Spessart\, Hesse)
 DESCRIPTION:Christmas market · Sat 5 Dec 11–21\, Sun 6 Dec 11–18 (2026
  )\; giant Advent wreath\, winter forest\, crafts\, brass bands & alphorns\
  nhttps://www.bad-orb.info/veranstaltungen/bad-orber-weihnachtsmarkt2\nFeed
- : Local events\nNotion: https://app.notion.com/40dff850d5ef819296f5e142db3
- 20f4f
+ : Local events\nNotion: https://app.notion.com/p/40dff850d5ef819296f5e142d
+ b320f4f
 URL:https://www.bad-orb.info/veranstaltungen/bad-orber-weihnachtsmarkt2
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-42dff850d5ef81a7bdbacdf90de8291b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Braunfelser Christnikelsmarkt (castle town\, 2nd Advent weekend)
@@ -2325,14 +2312,14 @@ DESCRIPTION:Christmas market · Sat 5 Dec 13–22\, Sun 6 Dec 11–18 (2026
  ark below Schloss Braunfels\; St Nicholas Sun 17–18 · stay: Schlosshote
  l Braunfels (stone tower house\, vaulted sauna\; room rates not published)
  \nhttps://braunfels-erleben.de/\nFeed: Local events\nNotion: https://app.n
- otion.com/42dff850d5ef8145953ceecbabf331ca
+ otion.com/p/42dff850d5ef8145953ceecbabf331ca
 URL:https://braunfels-erleben.de/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-405ff850d5ef81439564e73b3ad44f92@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Bronnbacher Weihnachtsmarkt (Kloster Bronnbach)
@@ -2340,7 +2327,7 @@ LOCATION:Wertheim-Bronnbach
 DESCRIPTION:Christmas market · Gothic cloister of Kloster Bronnbach (2026:
   5–6 Dec)\nhttps://www.kloster-bronnbach.de/Veranstaltungen/Veranstaltun
  gskalender.html?edet=2428\nFeed: Local events\nNotion: https://app.notion.
- com/405ff850d5ef813cb21be98882fb2877
+ com/p/405ff850d5ef813cb21be98882fb2877
 URL:https://www.kloster-bronnbach.de/Veranstaltungen/Veranstaltungskalender
  .html?edet=2428
 CATEGORIES:Local events
@@ -2348,7 +2335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef818b9597e213cfe0d99d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Buttnmandl & Kramperl: Gebirgsjäger St Nicholas procession
@@ -2356,14 +2343,15 @@ LOCATION:Bischofswiesen → Berchtesgaden (Bavaria)
 DESCRIPTION:Krampus · Sat 5 Dec 2026: mulled wine from 13:30 at the Gebirg
  sjäger barracks (Strub)\, departs 14:00\, Schlossplatz Berchtesgaden ~15:
  15\nhttps://www.berchtesgaden.de/staade-zeit/buttnmandl-kramperl\nFeed: Lo
- cal events\nNotion: https://app.notion.com/3f7ff850d5ef81cea82ad0e057c67943
+ cal events\nNotion: https://app.notion.com/p/3f7ff850d5ef81cea82ad0e057c67
+ 943
 URL:https://www.berchtesgaden.de/staade-zeit/buttnmandl-kramperl
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-418ff850d5ef817c957dfbbf61940abf@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Cochemer Adventszauber on the Reichsburg
@@ -2371,14 +2359,14 @@ LOCATION:Cochem (Mosel)\, Reichsburg
 DESCRIPTION:Christmas market · 2nd Advent weekend (2026: Sat 5 – Sun 6 D
  ec\, 11–18)\; tickets from 1 Nov at the castle shop or online\nhttps://r
  eichsburg-cochem.de/cochemer-adventszauber/\nFeed: Local events\nNotion: h
- ttps://app.notion.com/418ff850d5ef81d0b3c9eb110659bc36
+ ttps://app.notion.com/p/418ff850d5ef81d0b3c9eb110659bc36
 URL:https://reichsburg-cochem.de/cochemer-adventszauber/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef818c8573f97ee0879b9d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261214
 SUMMARY:Eltviller Weihnachtsmarkt & Eberbacher Weihnacht
@@ -2386,7 +2374,7 @@ LOCATION:Eltville-Hattenheim (Rheingau)
 DESCRIPTION:Christmas market · Advent weekends (2026: 5–6 Dec\; Eberbach
   5–6 & 12–13 Dec)\nhttps://www.eltville.de/freizeit-tourismus/kultur-v
  eranstaltungen/feste-events/\nFeed: Local events\nNotion: https://app.noti
- on.com/3f7ff850d5ef81ba869adbedf7e945c4
+ on.com/p/3f7ff850d5ef81ba869adbedf7e945c4
 URL:https://www.eltville.de/freizeit-tourismus/kultur-veranstaltungen/feste
  -events/
 CATEGORIES:Local events
@@ -2394,7 +2382,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-416ff850d5ef81e7a118d665b08c4033@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Eppinger Weihnachtsmarkt (Fachwerk old town & Marktplatz)
@@ -2402,14 +2390,14 @@ LOCATION:Eppingen (Kraichgau)
 DESCRIPTION:Christmas market · One Saturday in Advent (2026: Sat 5 Dec fro
  m 11:00)\, old town car-free that day\nhttps://www.eppingen.de/freizeit-ku
  ltur/veranstaltungskalender\nFeed: Local events\nNotion: https://app.notio
- n.com/416ff850d5ef81519edbd66723d0eb04
+ n.com/p/416ff850d5ef81519edbd66723d0eb04
 URL:https://www.eppingen.de/freizeit-kultur/veranstaltungskalender
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81898b5bf2bdf9f525bd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Gasteiner Krampuslauf – ~100 Krampuspassen\, house to house
@@ -2418,28 +2406,28 @@ DESCRIPTION:Krampus · Every year 5 & 6 Dec\, from ~16:30 until late (2026:
   Sat 5 – Sun 6 Dec). 5 Dec mostly in the centres of Bad Gastein\, Bad Ho
  fgastein and Dorfgastein\; 6 Dec in the outlying areas\nhttps://www.gastei
  nertal.com/krampuslauf/\nFeed: Local events\nNotion: https://app.notion.co
- m/3f7ff850d5ef817e805ee435d3556955
+ m/p/3f7ff850d5ef817e805ee435d3556955
 URL:https://www.gasteinertal.com/krampuslauf/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81b087c5dd873f7335f8@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Kirchseeoner Perchtenlauf: Kirchseeon Süd
 LOCATION:Kirchseeon (Upper Bavaria)
 DESCRIPTION:Krampus · Sat 5 Dec 2026\, 15:00 from Theodor-Haagn-Str.\nhttp
  s://maskeum.de/laufplan-perchten/\nFeed: Local events\nNotion: https://app
- .notion.com/3f7ff850d5ef811984c5d0d0ebe54f13
+ .notion.com/p/3f7ff850d5ef811984c5d0d0ebe54f13
 URL:https://maskeum.de/laufplan-perchten/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81e6938cf84005d01472@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Klosn in Stilfs
@@ -2447,43 +2435,44 @@ LOCATION:Stilfs\, Vinschgau (South Tyrol\, Italy)
 DESCRIPTION:Krampus · Sat 5 Dec 2026\, from 14:00 in the village centre\, 
  then Ave Maria bell and the Klosnfest in the evening\nhttps://www.suedtiro
  l.com/event/377/klosn-in-stilfs\nFeed: Local events\nNotion: https://app.n
- otion.com/3f7ff850d5ef81dcae13f8ab6672d1e2
+ otion.com/p/3f7ff850d5ef81dcae13f8ab6672d1e2
 URL:https://www.suedtirol.com/event/377/klosn-in-stilfs
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-41aff850d5ef8109bd02d489865f0524@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Kunst trifft Wein painting workshop (Kloster Eberbach)
 LOCATION:Eltville (Kloster Eberbach\, Vinothek)
 DESCRIPTION:Workshop · next session Sat 5 Dec 17–19\, €49\; also Sat 1
  2 Dec 17–19 (Thu 26 Nov session has passed)\nhttps://kloster-eberbach.de
- /de/vor-ort/aktuelle-termine\nFeed: Arts\nNotion: https://app.notion.com/4
- 1aff850d5ef819da976cf1d957adbe1
+ /de/vor-ort/aktuelle-termine\nFeed: Arts\nNotion: https://app.notion.com/p
+ /41aff850d5ef819da976cf1d957adbe1
 URL:https://kloster-eberbach.de/de/vor-ort/aktuelle-termine
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81ef9890ce0d289c9c5b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Lauf der Krampusse at the Salzburger Christkindlmarkt
 LOCATION:Domplatz\, Salzburg (Austria)
 DESCRIPTION:Krampus · Sat 5 Dec 2026\, expected around 19:00\, big stage o
  n the Domplatz\nhttps://christkindlmarkt.co.at/wichtige-termine/\nFeed: Lo
- cal events\nNotion: https://app.notion.com/3f7ff850d5ef812c9749ca303c8ab54d
+ cal events\nNotion: https://app.notion.com/p/3f7ff850d5ef812c9749ca303c8ab
+ 54d
 URL:https://christkindlmarkt.co.at/wichtige-termine/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-429ff850d5ef816d8297e8fecaf18c49@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Neuleininger Weihnachtsmarkt (town gate to castle ruin)
@@ -2493,43 +2482,43 @@ DESCRIPTION:Christmas market · Sat 5 Dec 15–21\, Sun 6 Dec 14–20 (2nd
  g the Kirchengasse into the castle ruin · Sun: Nikolaus 16:00\, brass ban
  d at the castle 17:00 · village car parks fill fast\; free overflow parki
  ng in Sausenheim (~1 km) with e-tuk-tuk shuttle\nhttps://weihnachtsmarkt-n
- euleiningen.de/info/\nFeed: Local events\nNotion: https://app.notion.com/4
- 29ff850d5ef811091e4f2c3e8606de8
+ euleiningen.de/info/\nFeed: Local events\nNotion: https://app.notion.com/p
+ /429ff850d5ef811091e4f2c3e8606de8
 URL:https://weihnachtsmarkt-neuleiningen.de/info/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef8145be4ecfea81b787ac@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Schlender-Advent on the historic market square
 LOCATION:Bacharach (Middle Rhine)
 DESCRIPTION:Christmas market · 2nd Advent weekend (2026: 5–6 Dec)\nhttps
  ://www.bacharach.de/freizeit/veranstaltungen\nFeed: Local events\nNotion: 
- https://app.notion.com/3f7ff850d5ef81f2a6f6fab93aad56c2
+ https://app.notion.com/p/3f7ff850d5ef81f2a6f6fab93aad56c2
 URL:https://www.bacharach.de/freizeit/veranstaltungen
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef818ca712d31080bbdc3f@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20270831
 SUMMARY:Shigeru Ban (Centre Pompidou-Metz)
 LOCATION:Metz (France)
 DESCRIPTION:Exhibition · 5 Dec 2026 – 30 Aug 2027\nhttps://www.centrepom
- pidou-metz.fr/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef812
- 39ca4f2ea18a78b06
+ pidou-metz.fr/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8
+ 1239ca4f2ea18a78b06
 URL:https://www.centrepompidou-metz.fr/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f9ff850d5ef81c5b77ecdb51fab5a66@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Traditioneller Nikolausmarkt\, Heppenheim old town
@@ -2537,7 +2526,7 @@ LOCATION:Heppenheim (Bergstraße)
 DESCRIPTION:Christmas market · First weekend in December (2026: Sat 5 – 
  Sun 6 Dec)\nhttps://www.heppenheim.de/kalender/2026/dezember/2026-12-05-tr
  aditioneller-nikolausmarkt/\nFeed: Local events\nNotion: https://app.notio
- n.com/3f9ff850d5ef810b8d1ee58b646478ec
+ n.com/p/3f9ff850d5ef810b8d1ee58b646478ec
 URL:https://www.heppenheim.de/kalender/2026/dezember/2026-12-05-traditionel
  ler-nikolausmarkt/
 CATEGORIES:Local events
@@ -2545,35 +2534,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-409ff850d5ef8159938ed278cf1687c2@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Weihnachtsmarkt Braubach
 LOCATION:Braubach (Middle Rhine)
 DESCRIPTION:Sat–Sun 14:00–20:00 on the Marktplatz.\nhttps://www.romanti
  scher-rhein.de/e-weihnachtsmarkt-12-2\nFeed: Local events\nNotion: https:/
- /app.notion.com/409ff850d5ef81cf8999fe7a1b1dfa1d
+ /app.notion.com/p/409ff850d5ef81cf8999fe7a1b1dfa1d
 URL:https://www.romantischer-rhein.de/e-weihnachtsmarkt-12-2
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef81088454d0c500b0b8df@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Kirchseeoner Perchtenlauf: Spannleitenberg
 LOCATION:Kirchseeon (Upper Bavaria)
 DESCRIPTION:Krampus · Sun 6 Dec 2026\, 16:00 from Gartenweg\nhttps://maske
  um.de/laufplan-perchten/\nFeed: Local events\nNotion: https://app.notion.c
- om/3f7ff850d5ef8131b99efbbb24e80f91
+ om/p/3f7ff850d5ef8131b99efbbb24e80f91
 URL:https://maskeum.de/laufplan-perchten/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-405ff850d5ef81b881edfef0e77db76b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Kunst & Korinthen craft market (Zitadelle Mainz)
@@ -2581,7 +2570,7 @@ LOCATION:Mainz (Zitadelle)
 DESCRIPTION:Sun 6 Dec 2026. No longer clashes: the Bad Mitterndorf Krampus 
  trip (4–6 Dec) was called off on 31 Oct.\nhttps://www.zitadelle-mainz.de
  /weihnachtsmarkt-kunst-korinthen-am-sonntag-6-dezember-2026/\nFeed: Arts\n
- Notion: https://app.notion.com/405ff850d5ef81ada64ddc04589eb94c
+ Notion: https://app.notion.com/p/405ff850d5ef81ada64ddc04589eb94c
 URL:https://www.zitadelle-mainz.de/weihnachtsmarkt-kunst-korinthen-am-sonnt
  ag-6-dezember-2026/
 CATEGORIES:Arts
@@ -2589,43 +2578,43 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef8120bda7e399ca2b889f@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Nikolo & Kinderkrampus at the Christkindlmarkt
 LOCATION:Domplatz\, Salzburg (Austria)
 DESCRIPTION:Krampus · Sun 6 Dec 2026\, 15:30 (child-friendly)\nhttps://chr
  istkindlmarkt.co.at/wichtige-termine/\nFeed: Local events\nNotion: https:/
- /app.notion.com/3f7ff850d5ef81329350c6c850603c50
+ /app.notion.com/p/3f7ff850d5ef81329350c6c850603c50
 URL:https://christkindlmarkt.co.at/wichtige-termine/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-402ff850d5ef816d9761c7f8d6ebe70c@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Cochem Nikolausmarkt
 LOCATION:Cochem (Mosel)
 DESCRIPTION:Christmas market · December (2026: Wed 9 Dec)\nhttps://www.coc
- hem.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/402ff
- 850d5ef8135a64cfb9c3c4e9834
+ hem.de/kalender/\nFeed: Local events\nNotion: https://app.notion.com/p/402
+ ff850d5ef8135a64cfb9c3c4e9834
 URL:https://www.cochem.de/kalender/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef810f9e3fc84c943f1efc@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214
 SUMMARY:Bad Wildbader Weihnachtsmarkt (Kurpark\, Trinkhallenplatz)
 LOCATION:Bad Wildbad (Northern Black Forest)
 DESCRIPTION:Christmas market · December (2026: 10–13 Dec)\nhttps://www.b
  ad-wildbad.de/de/veranstaltungen/bad-wildbader-weihnachtsmarkt-id_17874/\n
- Feed: Local events\nNotion: https://app.notion.com/3f7ff850d5ef81db9517f17
- f90da85ec
+ Feed: Local events\nNotion: https://app.notion.com/p/3f7ff850d5ef81db9517f
+ 17f90da85ec
 URL:https://www.bad-wildbad.de/de/veranstaltungen/bad-wildbader-weihnachtsm
  arkt-id_17874/
 CATEGORIES:Local events
@@ -2633,7 +2622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-426ff850d5ef81e693b7c7c7ac959019@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Blieskasteler Krippenausstellung (nativity scenes\, Alte Markthalle
@@ -2643,15 +2632,30 @@ DESCRIPTION:Tradition · nativity-scene exhibition opens Thu 10 Dec 2026\,
  17:00\, in the Alte Markthalle (closing date not published)\nhttps://www.b
  lieskastel.de/stadt/aktuelles/veranstaltungen-der-stadt-blieskastel/termin
  detail/blieskasteler-krippenausstellung\nFeed: Local events\nNotion: https
- ://app.notion.com/426ff850d5ef817f9222e6fbc8461e66
+ ://app.notion.com/p/426ff850d5ef817f9222e6fbc8461e66
 URL:https://www.blieskastel.de/stadt/aktuelles/veranstaltungen-der-stadt-bl
  ieskastel/termindetail/blieskasteler-krippenausstellung
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:booking-42eff850d5ef81909246ec76e79af2d2-cancel-deadline@greta-main-cal
+ endar
+DTSTAMP:20261207T063522Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Decide on St. Wendel Christmas-market stay: free cancellation ends
+LOCATION:Angel's Hotel am Fruchtmarkt\, St. Wendel
+DESCRIPTION:Reminder: last day to cancel the 12–13 Dec 2026 stay free of 
+ charge.\nhttps://www.angelshotel-fruchtmarkt.de/\nFeed: Bookings\nNotion: 
+ https://app.notion.com/p/42fff850d5ef81c59cc0f68f9f3d0024
+URL:https://www.angelshotel-fruchtmarkt.de/
+CATEGORIES:Bookings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:event-414ff850d5ef811ba134f8d10315e86a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gelnhäuser Weihnachtsmarkt (Ober- & Untermarkt)
@@ -2659,8 +2663,8 @@ LOCATION:Gelnhausen (Kinzig valley)
 DESCRIPTION:Christmas market · Thu–Sun 10–13 Dec 2026 (Thu–Fri 16–
  21:30\, Sat 14–21:30\, Sun 12–19)\nhttps://www.gelnhausen.de/freizeit-
  kultur/veranstaltungen/weihnachtsstadt-gelnhausen-2026/weihnachtsmarkt/\nF
- eed: Local events\nNotion: https://app.notion.com/414ff850d5ef8126a046fbdc
- a77696d5
+ eed: Local events\nNotion: https://app.notion.com/p/414ff850d5ef8126a046fb
+ dca77696d5
 URL:https://www.gelnhausen.de/freizeit-kultur/veranstaltungen/weihnachtssta
  dt-gelnhausen-2026/weihnachtsmarkt/
 CATEGORIES:Local events
@@ -2668,7 +2672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-413ff850d5ef810d9d2bec1d08f97496@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261214
 SUMMARY:Hachenburger Weihnachtsmarkt (Alter Markt & old town)
@@ -2676,14 +2680,14 @@ LOCATION:Hachenburg (Westerwald)
 DESCRIPTION:Christmas market · Thu–Sun around 3rd Advent (2026: 10–13 
  Dec\; Thu–Sat 11–20\, Sun 11–18)\nhttps://werbering-hachenburg.de/we
  rbering-veranstaltungen\nFeed: Local events\nNotion: https://app.notion.co
- m/413ff850d5ef81c69ce4f7c2ea36171f
+ m/p/413ff850d5ef81c69ce4f7c2ea36171f
 URL:https://werbering-hachenburg.de/werbering-veranstaltungen
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-42aff850d5ef81c2a331d172f49495a7@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gernsbacher Weihnachtsmarkt (historic old town)
@@ -2693,15 +2697,15 @@ DESCRIPTION:Christmas market · Fri 11 Dec 18–22\, Sat 12 Dec 14–22\, S
   to the Kornhausplatz · living nativity scene\, St. Nikolaus Sun 15:00 ·
   car parks Färbertor and Salmen · stay: Hotel Schloss Eberstein above th
  e town (free parking)\nhttps://www.gernsbach.de/startseite/erleben/weihnac
- htsmarkt.html\nFeed: Local events\nNotion: https://app.notion.com/42aff850
- d5ef8131bd9cdc48bb161bcb
+ htsmarkt.html\nFeed: Local events\nNotion: https://app.notion.com/p/42aff8
+ 50d5ef8131bd9cdc48bb161bcb
 URL:https://www.gernsbach.de/startseite/erleben/weihnachtsmarkt.html
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-42bff850d5ef81d18b0fdf9c331a8d33@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Neukastel glüht – Advent weekend with art market on the Slevogth
@@ -2712,15 +2716,15 @@ DESCRIPTION:Christmas market · Fri 11 Dec 16–21\, Sat 12 Dec 14–21\, S
  sgut Neukastel): art market with regional artists\, exhibition by RPTU Lan
  dau art students\, live music\, soup\, waffles\, Glühwein · stay: Leinsw
  eiler Hof about 1 km away (free parking\, spa)\nhttps://www.slevogthof.de/
- veranstaltungen/\nFeed: Local events\nNotion: https://app.notion.com/42bff
- 850d5ef81119ad2ffd8f79ecc53
+ veranstaltungen/\nFeed: Local events\nNotion: https://app.notion.com/p/42b
+ ff850d5ef81119ad2ffd8f79ecc53
 URL:https://www.slevogthof.de/veranstaltungen/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-428ff850d5ef8113b3adc7f86e999d8e@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtlicher Hüttenzauber (Sayner Hütte)
@@ -2728,14 +2732,14 @@ LOCATION:Bendorf-Sayn (Sayner Hütte\, Gießhalle)
 DESCRIPTION:Craft market · Fri 11 Dec 17–21\, Sat 12 Dec 15–21\, Sun 1
  3 Dec 11–18 · €3 · indoors\, parking next to the site\nhttps://www.s
  aynerhuette.org/veranstaltungen/\nFeed: Arts\nNotion: https://app.notion.c
- om/428ff850d5ef8120a809cff58f4f20f7
+ om/p/428ff850d5ef8120a809cff58f4f20f7
 URL:https://www.saynerhuette.org/veranstaltungen/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40cff850d5ef81dd8a80d77ae3b3e64d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtsmarkt Bad Ems
@@ -2743,7 +2747,7 @@ LOCATION:Bad Ems (Lahn)
 DESCRIPTION:Christmas market · 2026: Fri 11–Sun 13 Dec\, Festplatz by St
  . Martin (hours unconfirmed)\nhttps://preview.social.module.we2p.de/detail
  /id=6ae7205387ec688898c78c50\nFeed: Local events\nNotion: https://app.noti
- on.com/40cff850d5ef81ee9230de18924a8d37
+ on.com/p/40cff850d5ef81ee9230de18924a8d37
 URL:https://preview.social.module.we2p.de/detail/id=6ae7205387ec688898c78c5
  0
 CATEGORIES:Local events
@@ -2751,7 +2755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-40cff850d5ef816ab60ed7083628ce35@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261221
 SUMMARY:Weilburger Weihnachtsmarkt
@@ -2759,14 +2763,14 @@ LOCATION:Weilburg (Lahn)
 DESCRIPTION:Christmas market · 2026: weekends 11–13 and 18–20 Dec only
  \; Fri 17–22\, Sat 13–22\, Sun 13–20\nhttps://www.weilburg.de/mein-w
  eilburg/veranstaltungen/\nFeed: Local events\nNotion: https://app.notion.c
- om/40cff850d5ef81c18884f6d089b9081e
+ om/p/40cff850d5ef81c18884f6d089b9081e
 URL:https://www.weilburg.de/mein-weilburg/veranstaltungen/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-41aff850d5ef817f91f6f925ff1831ae@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Adventsglitzern – jewellery studios open (Idar-Oberstein)
@@ -2774,7 +2778,7 @@ LOCATION:Idar-Oberstein (Idar)
 DESCRIPTION:Open studios · Sat 12 Dec 2026\, 11–18\nhttps://www.idar-obe
  rstein.de/politik-verwaltung/aktuelles/pressemitteilungen/2026/november/id
  ar-obersteiner-adventsgluehen-2026/\nFeed: Arts\nNotion: https://app.notio
- n.com/41aff850d5ef81ef8795fa05b88a3f8b
+ n.com/p/41aff850d5ef81ef8795fa05b88a3f8b
 URL:https://www.idar-oberstein.de/politik-verwaltung/aktuelles/pressemittei
  lungen/2026/november/idar-obersteiner-adventsgluehen-2026/
 CATEGORIES:Arts
@@ -2782,7 +2786,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-418ff850d5ef819abecfc755fc25075c@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Cochemer Burgweihnacht on the Reichsburg (nativity play + Christmas
@@ -2791,50 +2795,50 @@ LOCATION:Cochem (Mosel)\, Reichsburg
 DESCRIPTION:Tradition · 3rd Advent weekend (2026: Sat 12 – Sun 13 Dec)\;
   adults €10\, family €26\; tickets online only from 1 Nov\nhttps://rei
  chsburg-cochem.de/cochems-castle-christmas/?lang=en\nFeed: Local events\nN
- otion: https://app.notion.com/418ff850d5ef81d5a70ce40592acd4c1
+ otion: https://app.notion.com/p/418ff850d5ef81d5a70ce40592acd4c1
 URL:https://reichsburg-cochem.de/cochems-castle-christmas/?lang=en
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-413ff850d5ef815c8042ec38dbe74d45@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Keramik Weihnachtsmarkt (Clayworks Mainz)
 LOCATION:Clayworks\, Mainz
 DESCRIPTION:https://rausgegangen.de/en/events/keramik-weihnachtsmarkt-2026-
- 0/\nFeed: Arts\nNotion: https://app.notion.com/413ff850d5ef81b799d5eec55ed
- 23bc5
+ 0/\nFeed: Arts\nNotion: https://app.notion.com/p/413ff850d5ef81b799d5eec55
+ ed23bc5
 URL:https://rausgegangen.de/en/events/keramik-weihnachtsmarkt-2026-0/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef8173b413faeddfde2d13@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Kirchseeoner Perchtenlauf: Kirchseeon Nord
 LOCATION:Kirchseeon (Upper Bavaria)
 DESCRIPTION:Krampus · Sat 12 Dec 2026\, 15:30 from the Waldfriedhof\nhttps
  ://maskeum.de/laufplan-perchten/\nFeed: Local events\nNotion: https://app.
- notion.com/3f7ff850d5ef813085defbc926fb2b79
+ notion.com/p/3f7ff850d5ef813085defbc926fb2b79
 URL:https://maskeum.de/laufplan-perchten/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3feff850d5ef818e9792f360b3e1689d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Kunsthandwerk 2026 im Rathausfoyer Wiesbaden
 LOCATION:Wiesbaden (Rathaus)
 DESCRIPTION:11–19\, free. Listing also mentions 11–13 Dec.\nhttps://mei
  ne-kunsthandwerker-termine.de/kunsthandwerk-2026-rathausfoyer-wiesbaden/23
- 799757/details\nFeed: Arts\nNotion: https://app.notion.com/3feff850d5ef816
- a96d7f430147ad929
+ 799757/details\nFeed: Arts\nNotion: https://app.notion.com/p/3feff850d5ef8
+ 16a96d7f430147ad929
 URL:https://meine-kunsthandwerker-termine.de/kunsthandwerk-2026-rathausfoye
  r-wiesbaden/23799757/details
 CATEGORIES:Arts
@@ -2842,14 +2846,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-409ff850d5ef816393abc236ef0b6c30@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Oppenheimer Weihnachtsmarkt
 LOCATION:Oppenheim (Rheinhessen)
 DESCRIPTION:Sat 14:00–21:00\, Sun 13:00–20:00.\nhttps://www.stadt-oppen
  heim.de/event/oppenheimer-weihnachtsmarkt-2025-2/\nFeed: Local events\nNot
- ion: https://app.notion.com/409ff850d5ef816685f9fff5afbe88b3
+ ion: https://app.notion.com/p/409ff850d5ef816685f9fff5afbe88b3
 URL:https://www.stadt-oppenheim.de/event/oppenheimer-weihnachtsmarkt-2025-2
  /
 CATEGORIES:Local events
@@ -2857,7 +2861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-418ff850d5ef81268ab7e2dd6befb5c0@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
 SUMMARY:Oppenheimer Weihnachtsmarkt (Marktplatz\, historic old town)
@@ -2865,16 +2869,37 @@ LOCATION:Oppenheim (Rheinhessen)
 DESCRIPTION:Christmas market · 3rd Advent weekend (2026: Sat 12 Dec 14–2
  1\, Sun 13 Dec 13–20)\; 40+ stalls\; Handel's Messiah in the Katharinenk
  irche Sun 17:00\nhttps://www.stadt-oppenheim.de/event/oppenheimer-weihnach
- tsmarkt-2025-2/\nFeed: Local events\nNotion: https://app.notion.com/418ff8
- 50d5ef81bc822bc3664d2757b1
+ tsmarkt-2025-2/\nFeed: Local events\nNotion: https://app.notion.com/p/418f
+ f850d5ef81bc822bc3664d2757b1
 URL:https://www.stadt-oppenheim.de/event/oppenheimer-weihnachtsmarkt-2025-2
  /
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:place-3f6ff850d5ef81e6ab5ff60873cf18cb@greta-main-calendar
+DTSTAMP:20261207T063522Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:🎄 St. Wendel Christmas market – Angel's am Fruchtmarkt
+LOCATION:Angel's – das Hotel am Fruchtmarkt\, St. Wendel (Saarland)
+DESCRIPTION:Booked stay at Angel's am Fruchtmarkt\, Charm Double with break
+ fast. Sat 12 → Sun 13 Dec 2026. Booking.com no. 5450345995. Total €220
+  incl. VAT. Free cancellation before 10 Dec 2026. Hotel approved check-in 
+ 15:00–16:00 at no extra charge (6 Dec 2026). Check-out by 11:00. Special
+  request: quiet room away from the lift\, larger bed. Market hours Fri–S
+ un 11–21. Café Le Journal on Sat 12 Dec around 18:30 is walk-in only: n
+ o reservation during the market\, and Moules Frites is not available in De
+ cember (only October and November).\nhttps://www.angelshotel-fruchtmarkt.d
+ e/\nFeed: Long weekends\nNotion: https://app.notion.com/p/40aff850d5ef81f0
+ b171f7015283a99a
+URL:https://www.angelshotel-fruchtmarkt.de/
+CATEGORIES:Long weekends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:event-3f7ff850d5ef81ba9613c022e2d80cf6@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Krampuslauf at the Münchner Christkindlmarkt
@@ -2882,14 +2907,14 @@ LOCATION:Munich old town (Marienplatz)
 DESCRIPTION:Krampus · Sun 13 Dec 2026\, 15:00–17:00\, from Augustinerstr
  aße to Viktualienmarkt / Altes Rathaus\nhttps://www.christkindlmarkt-muen
  chen.de/programm/krampuslauf\nFeed: Local events\nNotion: https://app.noti
- on.com/3f7ff850d5ef818d8274f4192df5f7ed
+ on.com/p/3f7ff850d5ef818d8274f4192df5f7ed
 URL:https://www.christkindlmarkt-muenchen.de/programm/krampuslauf
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-42aff850d5ef81a49deec70dce4bf452@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Belzemärtel in Reichental (masked pre-Christmas winter custom)
@@ -2898,79 +2923,79 @@ DESCRIPTION:Tradition · Mon 21 Dec 2026 from 17:30 · masked Belzemärtel
  figures from local legend roam the streets of the mountain village (FC Aue
  rhahn Reichental\; free) · about 15 min (9 km) by car from Schloss Eberst
  ein\nhttps://www.nussbaum.de/entdecken/events/belzemaertel-263062\nFeed: L
- ocal events\nNotion: https://app.notion.com/42aff850d5ef81e88008ff62da0abd
- 79
+ ocal events\nNotion: https://app.notion.com/p/42aff850d5ef81e88008ff62da0a
+ bd79
 URL:https://www.nussbaum.de/entdecken/events/belzemaertel-263062
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f7ff850d5ef8117b58fed567d53c018@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Perchtenlauf at the Christkindlmarkt (1st Rauhnacht)
 LOCATION:Domplatz\, Salzburg (Austria)
 DESCRIPTION:Krampus · Mon 21 Dec 2026\, 19:00\, big stage on the Domplatz\
  nhttps://christkindlmarkt.co.at/wichtige-termine/\nFeed: Local events\nNot
- ion: https://app.notion.com/3f7ff850d5ef812da944f5cc991fcd8a
+ ion: https://app.notion.com/p/3f7ff850d5ef812da944f5cc991fcd8a
 URL:https://christkindlmarkt.co.at/wichtige-termine/
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef819ba19af59e22d7fa52@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270621
 SUMMARY:Europa im Pop-Fieber + Kirchner bis Picasso (Frieder Burda)
 LOCATION:Baden-Baden (Museum Frieder Burda)
 DESCRIPTION:Exhibition · 23 Jan – 20 Jun 2027\nhttps://www.museum-friede
- r-burda.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81deb3
- 39e92bbb31a64e
+ r-burda.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81de
+ b339e92bbb31a64e
 URL:https://www.museum-frieder-burda.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81c6b216ecc3883a70bc@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20280117
 SUMMARY:Das stählerne Herz (Völklinger Hütte)
 LOCATION:Völklingen (Saarland)
 DESCRIPTION:Exhibition · 24 Jan 2027 – 16 Jan 2028\nhttps://voelklinger-
- huette.org/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8150b1
- 96ee17ab5b4a82
+ huette.org/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8150
+ b196ee17ab5b4a82
 URL:https://voelklinger-huette.org/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81e6b789daeece30adca@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270518
 SUMMARY:Frida Kahlo (Fondation Beyeler)
 LOCATION:Riehen / Basel (Switzerland)
 DESCRIPTION:Exhibition · 31 Jan – 17 May 2027 · book timed tickets earl
  y\nhttps://www.fondationbeyeler.ch/\nFeed: Arts\nNotion: https://app.notio
- n.com/3f7ff850d5ef8171a1ffd9b543fd195e
+ n.com/p/3f7ff850d5ef8171a1ffd9b543fd195e
 URL:https://www.fondationbeyeler.ch/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-421ff850d5ef81659f3ffcea3d589e8d@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270621
 SUMMARY:Eva Gonzalès (Van Gogh Museum Amsterdam)
 LOCATION:Amsterdam (Van Gogh Museum)
 DESCRIPTION:Exhibition · 12 Feb – 20 Jun 2027 · bigger trip idea · tim
  ed tickets\nhttps://www.vangoghmuseum.nl/en/about/news-and-press/press-ima
- ge-bank/images-eva-gonzales\nFeed: Arts\nNotion: https://app.notion.com/42
- 1ff850d5ef813a889ce36d1399db37
+ ge-bank/images-eva-gonzales\nFeed: Arts\nNotion: https://app.notion.com/p/
+ 421ff850d5ef813a889ce36d1399db37
 URL:https://www.vangoghmuseum.nl/en/about/news-and-press/press-image-bank/i
  mages-eva-gonzales
 CATEGORIES:Arts
@@ -2978,162 +3003,162 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef818798dcc337eca297d3@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270222
 SUMMARY:art karlsruhe 2027
 LOCATION:Karlsruhe (Messe)
 DESCRIPTION:Art fair · Thu 18 – Sun 21 Feb 2027\nhttps://www.art-karlsru
- he.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81749796e63
- 1a199846a
+ he.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81749796e
+ 631a199846a
 URL:https://www.art-karlsruhe.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef810f8896d6c255b0b566@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270628
 SUMMARY:Willkommen im Paradies (Städel)
 LOCATION:Frankfurt am Main (Städel Museum)
 DESCRIPTION:Exhibition · 24 Feb – 27 Jun 2027\nhttps://www.staedelmuseum
- .de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef813781f9da568
- 7068908
+ .de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef813781f9da5
+ 687068908
 URL:https://www.staedelmuseum.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-428ff850d5ef81d0b2cfebf41717d3f0@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270830
 SUMMARY:Beauty is Power – Helena Rubinstein (Bundeskunsthalle)
 LOCATION:Bonn (Bundeskunsthalle)
 DESCRIPTION:Exhibition · 26 Feb – 29 Aug 2027 · closed Mon · car park 
  at the building\nhttps://www.bundeskunsthalle.de/ausstellungen\nFeed: Arts
- \nNotion: https://app.notion.com/428ff850d5ef8170aeafd33d5d536775
+ \nNotion: https://app.notion.com/p/428ff850d5ef8170aeafd33d5d536775
 URL:https://www.bundeskunsthalle.de/ausstellungen
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-421ff850d5ef8102a97cf0d5216f2d11@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270628
 SUMMARY:MODERN FASHION – Wiener Werkstätte & Paris (Leopold Museum)
 LOCATION:Vienna (Leopold Museum\, MuseumsQuartier)
 DESCRIPTION:Exhibition · 26 Feb – 27 Jun 2027 · bigger trip idea · clo
  sed Tue\nhttps://www.leopoldmuseum.org/de/ausstellungen/154/modern-fashion
- \nFeed: Arts\nNotion: https://app.notion.com/421ff850d5ef8144b531f132449e9
- d2b
+ \nFeed: Arts\nNotion: https://app.notion.com/p/421ff850d5ef8144b531f132449
+ e9d2b
 URL:https://www.leopoldmuseum.org/de/ausstellungen/154/modern-fashion
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-41aff850d5ef8129af73fe97fe650311@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:Tag der offenen Töpferei 2027
 LOCATION:Potteries near us (e.g. Münchwald\, Lauschied)
 DESCRIPTION:Open studios · Sat 13 – Sun 14 Mar 2027\, 10–18\nhttps://w
  ww.tag-der-offenen-toepferei.de/bundesland/rheinland-pfalz\nFeed: Arts\nNo
- tion: https://app.notion.com/41aff850d5ef81579225f5aba5ce6d14
+ tion: https://app.notion.com/p/41aff850d5ef81579225f5aba5ce6d14
 URL:https://www.tag-der-offenen-toepferei.de/bundesland/rheinland-pfalz
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-428ff850d5ef81879ff1e8b67ff7dcd8@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270809
 SUMMARY:M.C. Escher (Kunstpalast Düsseldorf)
 LOCATION:Düsseldorf (Kunstpalast)
 DESCRIPTION:Exhibition · 17 Mar – 8 Aug 2027 · closed Mon · bigger tri
  p idea\nhttps://www.kunstpalast.de/de/event/escher/\nFeed: Arts\nNotion: h
- ttps://app.notion.com/428ff850d5ef81168dace5b39d79ad4c
+ ttps://app.notion.com/p/428ff850d5ef81168dace5b39d79ad4c
 URL:https://www.kunstpalast.de/de/event/escher/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-41aff850d5ef819088fdd619c449baf6@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:Art Paris 2027 (Grand Palais)
 LOCATION:Paris (Grand Palais)
 DESCRIPTION:Art fair · Thu 1 – Sun 4 Apr 2027 · bigger trip idea\nhttps
  ://www.artparis.com/en/access\nFeed: Arts\nNotion: https://app.notion.com/
- 41aff850d5ef81b09505eaf2fdf227e7
+ p/41aff850d5ef81b09505eaf2fdf227e7
 URL:https://www.artparis.com/en/access
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef810897ebfe388403b1fd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Höhr-Grenzhausen brennt Keramik
 LOCATION:Höhr-Grenzhausen (Westerwald)
 DESCRIPTION:Open workshops day · Sun 4 Apr 2027\nhttps://www.keramikmuseum
- .de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef815e93fec9cb3
- 8ba754c
+ .de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef815e93fec9c
+ b38ba754c
 URL:https://www.keramikmuseum.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81528b76da3d575fbdbd@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20271116
 SUMMARY:Calder on Stage (Centre Pompidou-Metz)
 LOCATION:Metz (France)
 DESCRIPTION:Exhibition · 10 Apr – 15 Nov 2027\nhttps://www.centrepompido
- u-metz.fr/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81fd9df
- 5eeaedfd6eb1b
+ u-metz.fr/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81fd9
+ df5eeaedfd6eb1b
 URL:https://www.centrepompidou-metz.fr/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81699cbdd491336688a5@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:Diessener Töpfermarkt 2027
 LOCATION:Dießen am Ammersee (Bavaria)
 DESCRIPTION:Ceramics market · Thu 6 – Sun 9 May 2027\, daily 10–18 (As
  cension weekend)\nhttps://www.diessener-toepfermarkt.de/\nFeed: Arts\nNoti
- on: https://app.notion.com/3f7ff850d5ef81c1b5bcc0518a2de8d8
+ on: https://app.notion.com/p/3f7ff850d5ef81c1b5bcc0518a2de8d8
 URL:https://www.diessener-toepfermarkt.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef818dad13c3d989872034@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Last day: Verner Panton (Vitra Schaudepot)
 LOCATION:Weil am Rhein (Vitra Campus)
 DESCRIPTION:Exhibition · running now\, until 9 May 2027\nhttps://www.desig
- n-museum.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81c38
- 6f6cee634a4266e
+ n-museum.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81c
+ 386f6cee634a4266e
 URL:https://www.design-museum.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef8180ad86ce69bafd0688@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:Vierthälermarkt – medieval market on the Rhine promenade (every 
@@ -3141,22 +3166,22 @@ SUMMARY:Vierthälermarkt – medieval market on the Rhine promenade (every
 LOCATION:Bacharach (Middle Rhine)
 DESCRIPTION:Medieval · May (next: 22–23 May 2027)\nhttps://www.bacharach
  .de/freizeit/veranstaltungen\nFeed: Local events\nNotion: https://app.noti
- on.com/3f7ff850d5ef81349e6fd6be58b78ff3
+ on.com/p/3f7ff850d5ef81349e6fd6be58b78ff3
 URL:https://www.bacharach.de/freizeit/veranstaltungen
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81b39574e430db2c1863@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270607
 SUMMARY:Europäischer Keramikmarkt Höhr-Grenzhausen
 LOCATION:Höhr-Grenzhausen (Westerwald)
 DESCRIPTION:Ceramics market · Sat 5 – Sun 6 Jun 2027\, ~130 exhibitors\n
  https://www.kannenbaeckerland.de/keramik/keramikmuseum/maerkte/keramikmark
- t/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef81438e04dc12f8f
- 69a39
+ t/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef81438e04dc12f
+ 8f69a39
 URL:https://www.kannenbaeckerland.de/keramik/keramikmuseum/maerkte/keramikm
  arkt/
 CATEGORIES:Arts
@@ -3164,63 +3189,63 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81b29d15fd8a3b62ba2c@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270920
 SUMMARY:documenta 16
 LOCATION:Kassel
 DESCRIPTION:Big show · 12 Jun – 19 Sep 2027 (100 days\, every 5 years)\n
- https://documenta.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850
- d5ef810ebc55c60874b85e18
+ https://documenta.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff8
+ 50d5ef810ebc55c60874b85e18
 URL:https://documenta.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef8112a8b1d4175d3a5c56@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20271018
 SUMMARY:Louise Bourgeois (Fondation Beyeler)
 LOCATION:Riehen / Basel (Switzerland)
 DESCRIPTION:Exhibition · 13 Jun – 17 Oct 2027 · overlaps Art Basel\nhtt
  ps://www.fondationbeyeler.ch/\nFeed: Arts\nNotion: https://app.notion.com/
- 3f7ff850d5ef8111aa4bce3aa421d774
+ p/3f7ff850d5ef8111aa4bce3aa421d774
 URL:https://www.fondationbeyeler.ch/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81f4ac1ec94d5165269b@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270621
 SUMMARY:Art Basel 2027
 LOCATION:Basel (Switzerland)
 DESCRIPTION:Art fair · Thu 17 – Sun 20 Jun 2027\nhttps://www.artbasel.co
- m/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8134b0a6fb0047e
- 5adbf
+ m/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8134b0a6fb004
+ 7e5adbf
 URL:https://www.artbasel.com/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81b595ecccc8eb87b28a@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:Steeger Weinblütenfest
 LOCATION:Bacharach (Middle Rhine)
 DESCRIPTION:Wine festival · June (2027: 18–20 Jun)\nhttps://www.bacharac
  h.de/freizeit/veranstaltungen\nFeed: Local events\nNotion: https://app.not
- ion.com/3f7ff850d5ef815b9266ccdc58633d9f
+ ion.com/p/3f7ff850d5ef815b9266ccdc58633d9f
 URL:https://www.bacharach.de/freizeit/veranstaltungen
 CATEGORIES:Local events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:event-3f6ff850d5ef81bf8036ccfb43104aae@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270702
 DTEND;VALUE=DATE:20270706
 SUMMARY:Sekt- und Biedermeierfest\, Eltville riverbank & castle rose garden
@@ -3228,7 +3253,7 @@ LOCATION:Eltville-Hattenheim (Rheingau)
 DESCRIPTION:Town festival · First weekend of July (2027: 2–5 Jul)\nhttps
  ://www.eltville.de/freizeit-tourismus/kultur-veranstaltungen/feste-events/
  sekt-und-biedermeierfest/\nFeed: Local events\nNotion: https://app.notion.
- com/3f7ff850d5ef81b99babd87d8b832ad3
+ com/p/3f7ff850d5ef81b99babd87d8b832ad3
 URL:https://www.eltville.de/freizeit-tourismus/kultur-veranstaltungen/feste
  -events/sekt-und-biedermeierfest/
 CATEGORIES:Local events
@@ -3236,21 +3261,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:artevent-3f7ff850d5ef81dcad1acb35b0f181ee@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20271108
 SUMMARY:Georg Baselitz (Frieder Burda)
 LOCATION:Baden-Baden (Museum Frieder Burda)
 DESCRIPTION:Exhibition · 10 Jul – 7 Nov 2027\nhttps://www.museum-frieder
- -burda.de/\nFeed: Arts\nNotion: https://app.notion.com/3f7ff850d5ef8127a68
- 8d6ac4b5810ac
+ -burda.de/\nFeed: Arts\nNotion: https://app.notion.com/p/3f7ff850d5ef8127a
+ 688d6ac4b5810ac
 URL:https://www.museum-frieder-burda.de/
 CATEGORIES:Arts
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:event-42fff850d5ef8112abeddfa699c23b6f@greta-main-calendar
+DTSTAMP:20261207T063522Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270901
+SUMMARY:Eberbacher Kuckucksmarkt (town fair)
+LOCATION:Eberbach am Neckar (festival ground 'In der Au')
+DESCRIPTION:Town festival · Fri 27 – Tue 31 Aug 2027\; opening keg-tappi
+ ng\, cattle show Tue morning\, fireworks Tue night\nhttps://www.eberbacher
+ -kuckucksmarkt.de/pb/home.html\nFeed: Local events\nNotion: https://app.no
+ tion.com/p/42fff850d5ef8179b8cafa22b87d9e28
+URL:https://www.eberbacher-kuckucksmarkt.de/pb/home.html
+CATEGORIES:Local events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:event-42cff850d5ef8112be2cce6399eb1894@greta-main-calendar
-DTSTAMP:20261206T063130Z
+DTSTAMP:20261207T063522Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271004
 SUMMARY:Erntedank- & Weinfest Sasbachwalden (wine festival with flower-floa
@@ -3259,10 +3299,45 @@ LOCATION:Sasbachwalden (Black Forest / Ortenau)
 DESCRIPTION:Wine festival · Fri 1 – Sun 3 Oct 2027 (78th) · festival te
  nt with food and music\, big parade of flower-decked floats on the Sunday 
  · stay: Der Engel in the village centre\nhttps://www.sasbachwalden.de/\nF
- eed: Local events\nNotion: https://app.notion.com/42cff850d5ef81f3890ff332
- d8c60957
+ eed: Local events\nNotion: https://app.notion.com/p/42cff850d5ef81f3890ff3
+ 32d8c60957
 URL:https://www.sasbachwalden.de/
 CATEGORIES:Local events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:booking-42eff850d5ef815e911ac4f956d06681-cancel-deadline@greta-main-cal
+ endar
+DTSTAMP:20261207T063522Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Decide on Salzburg Krampus trip: free cancellation ends (18:00)
+LOCATION:Altstadthotel Kasererbräu\, Salzburg
+DESCRIPTION:Reminder: free cancellation of the 4–7 Dec 2027 stay ends 2 D
+ ec 2027 at 18:00.\nhttps://www.kasererbraeu.at/\nFeed: Bookings\nNotion: h
+ ttps://app.notion.com/p/42fff850d5ef81c3af51d3b5a2b01df2
+URL:https://www.kasererbraeu.at/
+CATEGORIES:Bookings
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:place-3f7ff850d5ef81d98db7cda99f0d309d@greta-main-calendar
+DTSTAMP:20261207T063522Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271208
+SUMMARY:👹 Salzburg Krampus run trip
+LOCATION:Altstadthotel Kasererbräu\, 5020 Salzburg
+DESCRIPTION:Altstadthotel Kasererbräu\, Junior Suite\, Flexible Rate room 
+ & breakfast. Total €1\,141 incl. VAT (room €1\,066 + parking 3 nights 
+ €75)\; city tax not included. Free cancellation until 2 Dec 2027 18:00. 
+ Hotel: +43 662 842445. Main run expected Sun 5 Dec 2027 (official date sti
+ ll to be confirmed). Restaurants: Zum Zirkelwirt Sat 4 Dec 2027 19:00 (req
+ uested)\; Zwettler's Sun 5 Dec 2027 17:00 (requested)\; St. Peter Stiftsku
+ linarium Mon 6 Dec 2027 19:00 (confirmed\, table held until 21:15).\nhttps
+ ://www.kasererbraeu.at/\nFeed: Long weekends\nNotion: https://app.notion.c
+ om/p/42eff850d5ef81bbb8b8e27b41cea1e8
+URL:https://www.kasererbraeu.at/
+CATEGORIES:Long weekends
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
